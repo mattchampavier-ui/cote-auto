@@ -16,15 +16,6 @@
       {
         "date": "2026-10-21",
         "source": "chrome",
-        "ok": [],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0,
-        "budgetReached": true
-      },
-      {
-        "date": "2026-10-21",
-        "source": "chrome",
         "ok": [
           "peugeot-208-gti-30th",
           "porsche-911-997",
@@ -323,6 +314,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "porsche-boxster-986"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -375,7 +376,8 @@
       "imports/2026-11-23/renault-twingo-1.json",
       "imports/2026-11-23/vw-golf-4-gti-25.json",
       "imports/2026-11-30/peugeot-208-gti-30th.json",
-      "imports/2026-11-30/porsche-911-997.json"
+      "imports/2026-11-30/porsche-911-997.json",
+      "imports/2026-11-30/porsche-boxster-986.json"
     ]
   },
   "snapshots": {
@@ -1526,6 +1528,67 @@
         "rejected": 1,
         "rejectedReasons": {
           "prix hors marché": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 16,
+        "min": 15990,
+        "p25": 16855,
+        "median": 19995,
+        "p75": 25230,
+        "max": 31990,
+        "avgKm": 125000,
+        "medianKm": 131000,
+        "refKm": 110000,
+        "refPrice": 22750,
+        "eurPer10kKm": 930,
+        "newListings": 10,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 60,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3278388347",
+            "title": "PORSCHE BOXSTER Porsche 986 2.5i Tiptronic / Phase 1 / Cabriolet / Suivi Porsche Complet",
+            "url": "https://www.leboncoin.fr/ad/voitures/3278388347",
+            "price": 17299,
+            "km": 87878,
+            "year": 1998,
+            "city": "Élancourt",
+            "expected": 24800,
+            "discountPct": 30
+          },
+          {
+            "id": "3320282031",
+            "title": "Porsche Boxster",
+            "url": "https://www.leboncoin.fr/ad/voitures/3320282031",
+            "price": 16000,
+            "km": 129000,
+            "year": 1997,
+            "city": "Loriol-sur-Drôme",
+            "expected": 20980,
+            "discountPct": 24
+          },
+          {
+            "id": "3312292657",
+            "title": "PORSCHE BOXSTER 2.7i - 220 TYPE 986 CABRIOLET . PHASE 1",
+            "url": "https://www.leboncoin.fr/ad/voitures/3312292657",
+            "price": 15990,
+            "km": 132500,
+            "year": 2001,
+            "city": "Le Cannet",
+            "expected": 20660,
+            "discountPct": 23
+          }
+        ],
+        "proShare": 0.81,
+        "rejected": 4,
+        "rejectedReasons": {
+          "mot obligatoire absent": 4
         },
         "truncated": true
       }

@@ -9022,31 +9022,16 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Manuelle",
-        "powerDin": "260 Ch",
-        "powerFiscal": "18 Cv",
-        "color": "Noir",
-        "vehicleType": "Cabriolet",
-        "critair": "3",
-        "version": "Boxster 3.2 S",
-        "finition": "S",
-        "issuance": "10/2003",
         "zipcode": "88100",
-        "department": "Vosges",
-        "region": "Lorraine",
-        "images": 15,
+        "department": null,
+        "region": null,
+        "images": null,
         "favorites": null,
         "boosted": null,
-        "urgent": false,
-        "hasPhone": true,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
-        "others": {
-          "Permis": "Avec permis",
-          "VO récent": "false",
-          "custom_ref": "3914",
-          "Importé": "true",
-          "vehicle_history_report_status": "visible",
-          "spare_parts_availability": "Non renseignée"
-        }
+        "others": {}
       },
       "km": 101130,
       "price": 25950,
@@ -9058,7 +9043,7 @@
         }
       ],
       "firstSeen": "2026-08-29",
-      "lastSeen": "2026-10-15",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3171445222": {
@@ -10103,6 +10088,40 @@
       "lastSeen": "2026-10-21",
       "gone": null
     },
+    "3254628354": {
+      "title": "Porsche boxster 986 3.2 252 s kit jacquemond 997",
+      "url": "https://www.leboncoin.fr/ad/voitures/3254628354",
+      "city": "Cernay-lès-Reims",
+      "year": 2000,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "51420",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 174500,
+      "price": 17990,
+      "firstPrice": 17990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 17990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3255993553": {
       "title": "Porsche Boxster 986 2.7 220cv - Boîte manuelle - Historique limpide - Rapport d'expertise - Capote neuve",
       "url": "https://www.leboncoin.fr/ad/voitures/3255993553",
@@ -10625,6 +10644,40 @@
       "lastSeen": "2026-10-01",
       "gone": null
     },
+    "3269748866": {
+      "title": "Porsche Porsche Boxster Type 986 S 3.2 266 ch « 50 Jahre 550 Spyder » Tiptronic n°1939/1953",
+      "url": "https://www.leboncoin.fr/ad/voitures/3269748866",
+      "city": "Danjoutin",
+      "year": 2004,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "90400",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 75000,
+      "price": 31990,
+      "firstPrice": 31990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 31990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3270983963": {
       "title": "Porsche boxster 986 2.5",
       "url": "https://www.leboncoin.fr/ad/voitures/3270983963",
@@ -11123,7 +11176,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3278203400",
       "city": "La Roquette-sur-Siagne",
       "year": 2001,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -11149,7 +11202,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278252962": {
@@ -11191,7 +11244,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3278261473",
       "city": "Villeneuve-d'Ascq",
       "year": 2003,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -11217,7 +11270,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278261747": {
@@ -11225,7 +11278,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3278261747",
       "city": "Reims",
       "year": 2001,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-09-28",
       "details": {
         "fuel": "Essence",
@@ -11251,7 +11304,41 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3278275061": {
+      "title": "PORSCHE BOXSTER 3.2i - 266 TYPE 986 CABRIOLET S 50 ans du 550 Spyder PHASE 2",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278275061",
+      "city": "Sainte-Maxime",
+      "year": 2004,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "83120",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 135190,
+      "price": 29990,
+      "firstPrice": 29990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 29990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278292369": {
@@ -11312,7 +11399,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3278388347",
       "city": "Élancourt",
       "year": 1998,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-11-01",
       "details": {
         "fuel": "Essence",
@@ -11342,7 +11429,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278450457": {
@@ -11479,6 +11566,40 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3278619751": {
+      "title": "Porsche Boxster 986 S pack aero kit usine",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278619751",
+      "city": "Lagny-sur-Marne",
+      "year": 2002,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "77400",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 85000,
+      "price": 28900,
+      "firstPrice": 28900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 28900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3279539872": {
@@ -12211,6 +12332,40 @@
       "lastSeen": "2026-10-15",
       "gone": null
     },
+    "3287466872": {
+      "title": "Porsche boxster S 986",
+      "url": "https://www.leboncoin.fr/ad/voitures/3287466872",
+      "city": "Quimper",
+      "year": 2004,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "29000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 136500,
+      "price": 19000,
+      "firstPrice": 19000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 19000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3287729064": {
       "title": "Porsche Boxster PORSCHE BOXSTER 986 * 2.5 204 CH * MANUELLE * HARD-TOP, CUIR, JANTES ALLIAGE",
       "url": "https://www.leboncoin.fr/ad/voitures/3287729064",
@@ -12379,6 +12534,40 @@
       ],
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-02",
+      "gone": null
+    },
+    "3296479744": {
+      "title": "PORSCHE BOXSTER 2.7i 220ch TYPE 986 CABRIOLET - A partir de 350e/mois",
+      "url": "https://www.leboncoin.fr/ad/voitures/3296479744",
+      "city": "Courtomer",
+      "year": 2000,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "61390",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 149000,
+      "price": 16990,
+      "firstPrice": 16990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 16990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3296486563": {
@@ -12585,6 +12774,40 @@
       "lastSeen": "2026-11-02",
       "gone": null
     },
+    "3301744321": {
+      "title": "Porsche Boxster 986 2.7 CABRIOLET - VOLANT EN CUIR PACK SPORT",
+      "url": "https://www.leboncoin.fr/ad/voitures/3301744321",
+      "city": "Bordeaux",
+      "year": 2000,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "33000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 167000,
+      "price": 16450,
+      "firstPrice": 16450,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 16450
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3303874828": {
       "title": "Porsche Boxster 986 + Hard-Top D.Moris",
       "url": "https://www.leboncoin.fr/ad/voitures/3303874828",
@@ -12617,6 +12840,40 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3306011890": {
+      "title": "Porsche BOXSTER (986) 2.5",
+      "url": "https://www.leboncoin.fr/ad/voitures/3306011890",
+      "city": "Noyal-Châtillon-sur-Seiche",
+      "year": 1997,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "35230",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 171000,
+      "price": 15990,
+      "firstPrice": 15990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 15990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3306664664": {
@@ -12692,7 +12949,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3312292657",
       "city": "Le Cannet",
       "year": 2001,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -12718,7 +12975,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3315808489": {
@@ -12821,6 +13078,74 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3320282031": {
+      "title": "Porsche Boxster",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320282031",
+      "city": "Loriol-sur-Drôme",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "26270",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 129000,
+      "price": 16000,
+      "firstPrice": 16000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 16000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320402777": {
+      "title": "Porsche Boxster type 986 2.7Litres 220cv",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320402777",
+      "city": "Cazères-sur-l'Adour",
+      "year": 2000,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "40270",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 73000,
+      "price": 21900,
+      "firstPrice": 21900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 21900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
