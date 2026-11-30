@@ -8,16 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "porsche-911-997"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "porsche-boxster-987"
         ],
         "empty": [],
@@ -311,6 +301,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "citroen-saxo-vts"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -362,6 +362,7 @@
       "imports/2026-11-23/renault-megane-r26.json",
       "imports/2026-11-23/renault-twingo-1.json",
       "imports/2026-11-23/vw-golf-4-gti-25.json",
+      "imports/2026-11-30/citroen-saxo-vts.json",
       "imports/2026-11-30/peugeot-206-rc.json",
       "imports/2026-11-30/peugeot-208-gti-30th.json",
       "imports/2026-11-30/porsche-911-997.json",
@@ -3918,6 +3919,100 @@
         "rejected": 5,
         "rejectedReasons": {
           "mot obligatoire absent": 5
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 14,
+        "min": 2300,
+        "p25": 4725,
+        "median": 7400,
+        "p75": 11060,
+        "max": 13000,
+        "avgKm": 167000,
+        "medianKm": 173000,
+        "refKm": 150000,
+        "refPrice": 7930,
+        "eurPer10kKm": 130,
+        "newListings": 10,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 52,
+        "priceDrops": [
+          {
+            "id": "3302307101",
+            "title": "CITROEN SAXO VTS 1.6 16V - 120 - Bleu Grand Pavois / Amortisseurs PTS - Bilstein / Ligne Gr. N",
+            "url": "https://www.leboncoin.fr/ad/voitures/3302307101",
+            "from": 12980,
+            "to": 11980,
+            "totalDropPct": 7.7
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3317250270",
+            "title": "Citroën saxo vts",
+            "url": "https://www.leboncoin.fr/ad/voitures/3317250270",
+            "price": 2300,
+            "km": 18500,
+            "year": 2002,
+            "city": "Fort-de-France",
+            "expected": 9020,
+            "discountPct": 74
+          },
+          {
+            "id": "3316877044",
+            "title": "Citroën saxo vts",
+            "url": "https://www.leboncoin.fr/ad/voitures/3316877044",
+            "price": 3000,
+            "km": 320000,
+            "year": 1999,
+            "city": "Brest",
+            "expected": 6770,
+            "discountPct": 56
+          },
+          {
+            "id": "3319420846",
+            "title": "Citroën saxo VTS",
+            "url": "https://www.leboncoin.fr/ad/voitures/3319420846",
+            "price": 3500,
+            "km": 244000,
+            "year": 2000,
+            "city": "Biéville-Beuville",
+            "expected": 6770,
+            "discountPct": 48
+          },
+          {
+            "id": "3319819093",
+            "title": "Saxo vts 1.4",
+            "url": "https://www.leboncoin.fr/ad/voitures/3319819093",
+            "price": 4300,
+            "km": 210000,
+            "year": 2000,
+            "city": "La Saussaye",
+            "expected": 7160,
+            "discountPct": 40
+          },
+          {
+            "id": "3316313624",
+            "title": "Saxo VTS 1.6 8s",
+            "url": "https://www.leboncoin.fr/ad/voitures/3316313624",
+            "price": 6500,
+            "km": 156000,
+            "year": 2003,
+            "city": "Venarey-les-Laumes",
+            "expected": 7850,
+            "discountPct": 17
+          }
+        ],
+        "proShare": 0.14,
+        "rejected": 6,
+        "rejectedReasons": {
+          "mot exclu « pour pieces »": 1,
+          "mot obligatoire absent": 4,
+          "mot exclu « rallye »": 1
         },
         "truncated": true
       }

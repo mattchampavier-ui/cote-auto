@@ -24741,6 +24741,40 @@
       "gone": null,
       "description": "Je vends ma saxo vts, 3ème main, sans clim, le c.t sera passé pour la vente. Admission dynamique, decata, la vidange vient d'être effectuée, bougies + bobine neuve, batterie neuve, donne admission d'origine, catalyseur, volant tulipé alcantara, silencieux inox + 5ème roue jante toulouse.\nTraitement anti corrosion. \n Visible = disponible. Plus de renseignements, uniquement par téléphone ou sms (appel de préférence).\nPas d'échanges, sauf golf 4 ou 5 tdi en bonne état + rajout de votre part. \n\n4800€ à débattre."
     },
+    "3195365525": {
+      "title": "Saxo vtr/vts 8s",
+      "url": "https://www.leboncoin.fr/ad/voitures/3195365525",
+      "city": "Chambray-lès-Tours",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "37170",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 114500,
+      "price": 7000,
+      "firstPrice": 7000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 7000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3198012563": {
       "title": "Saxo VTS 1.6l 16s",
       "url": "https://www.leboncoin.fr/ad/voitures/3198012563",
@@ -27702,7 +27736,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3302307101",
       "city": "Grandvilliers",
       "year": 2000,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -27719,16 +27753,20 @@
         "others": {}
       },
       "km": 175000,
-      "price": 12980,
+      "price": 11980,
       "firstPrice": 12980,
       "priceHistory": [
         {
           "date": "2026-11-23",
           "price": 12980
+        },
+        {
+          "date": "2026-11-30",
+          "price": 11980
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3303700536": {
@@ -27736,7 +27774,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3303700536",
       "city": "Ingré",
       "year": 1999,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -27762,7 +27800,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3309627681": {
@@ -28034,7 +28072,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3315016873": {
@@ -28068,7 +28106,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3316033016": {
@@ -28137,6 +28175,312 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3316313624": {
+      "title": "Saxo VTS 1.6 8s",
+      "url": "https://www.leboncoin.fr/ad/voitures/3316313624",
+      "city": "Venarey-les-Laumes",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "21150",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 156000,
+      "price": 6500,
+      "firstPrice": 6500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 6500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3316877044": {
+      "title": "Citroën saxo vts",
+      "url": "https://www.leboncoin.fr/ad/voitures/3316877044",
+      "city": "Brest",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "29200",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 320000,
+      "price": 3000,
+      "firstPrice": 3000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 3000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3317250270": {
+      "title": "Citroën saxo vts",
+      "url": "https://www.leboncoin.fr/ad/voitures/3317250270",
+      "city": "Fort-de-France",
+      "year": 2002,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "97200",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 18500,
+      "price": 2300,
+      "firstPrice": 2300,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 2300
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3317579797": {
+      "title": "Magnifique Saxo VTS 1,6 100 chevaux d’origine",
+      "url": "https://www.leboncoin.fr/ad/voitures/3317579797",
+      "city": "Valence",
+      "year": 2002,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "26000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 157000,
+      "price": 9500,
+      "firstPrice": 9500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 9500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3318911928": {
+      "title": "Saxo vts 16v",
+      "url": "https://www.leboncoin.fr/ad/voitures/3318911928",
+      "city": "Niort",
+      "year": 2002,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "79000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 68000,
+      "price": 13000,
+      "firstPrice": 13000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 13000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319420846": {
+      "title": "Citroën saxo VTS",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319420846",
+      "city": "Biéville-Beuville",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "14112",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 244000,
+      "price": 3500,
+      "firstPrice": 3500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 3500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319819093": {
+      "title": "Saxo vts 1.4",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319819093",
+      "city": "La Saussaye",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "27370",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 210000,
+      "price": 4300,
+      "firstPrice": 4300,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 4300
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319938760": {
+      "title": "Citroën Saxo VTS 1.6 16v",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319938760",
+      "city": "Angoulême",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "16000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 187000,
+      "price": 11500,
+      "firstPrice": 11500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 11500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320236351": {
+      "title": "Saxo VTS 16v",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320236351",
+      "city": "Le Pouzin",
+      "year": 2002,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "07250",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 216000,
+      "price": 7800,
+      "firstPrice": 7800,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 7800
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
