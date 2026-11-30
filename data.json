@@ -5,31 +5,6 @@
     "lastRecap": "2026-10",
     "runs": [
       {
-        "date": "2026-10-21",
-        "source": "chrome",
-        "ok": [
-          "peugeot-208-gti-30th",
-          "porsche-911-997",
-          "porsche-boxster-986",
-          "porsche-boxster-987",
-          "renault-twingo-1",
-          "peugeot-206-rc",
-          "renault-clio-2-rs",
-          "citroen-saxo-vts",
-          "peugeot-306-s16",
-          "bmw-z3-19-20",
-          "vw-golf-4-gti-25",
-          "alfa-156-v6",
-          "mazda-mx5-na",
-          "peugeot-205-gti",
-          "honda-s2000",
-          "renault-megane-r26"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
@@ -325,6 +300,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "renault-twingo-1"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -379,7 +364,8 @@
       "imports/2026-11-30/peugeot-208-gti-30th.json",
       "imports/2026-11-30/porsche-911-997.json",
       "imports/2026-11-30/porsche-boxster-986.json",
-      "imports/2026-11-30/porsche-boxster-987.json"
+      "imports/2026-11-30/porsche-boxster-987.json",
+      "imports/2026-11-30/renault-twingo-1.json"
     ]
   },
   "snapshots": {
@@ -2429,6 +2415,46 @@
           "mot exclu « twingo ii »": 2,
           "mot exclu « twingo 2 »": 1,
           "prix hors marché": 2
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 3,
+        "min": 1990,
+        "p25": 2220,
+        "median": 2450,
+        "p75": 3475,
+        "max": 4500,
+        "avgKm": 210000,
+        "medianKm": 213000,
+        "refKm": 150000,
+        "refPrice": 2450,
+        "eurPer10kKm": null,
+        "newListings": 3,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 58,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3305736990",
+            "title": "RENAULT TWINGO 1.2i - 60 Toit ouvrant",
+            "url": "https://www.leboncoin.fr/ad/voitures/3305736990",
+            "price": 1990,
+            "km": 212720,
+            "year": 2000,
+            "city": "Saint-Georges-des-Coteaux",
+            "expected": 2450,
+            "discountPct": 19
+          }
+        ],
+        "proShare": 0.33,
+        "rejected": 17,
+        "rejectedReasons": {
+          "variante non reconnue": 16,
+          "mot exclu « twingo ii »": 1
         },
         "truncated": true
       }

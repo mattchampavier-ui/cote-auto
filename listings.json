@@ -20367,6 +20367,40 @@
       "lastSeen": "2026-11-02",
       "gone": null
     },
+    "3305736990": {
+      "title": "RENAULT TWINGO 1.2i - 60 Toit ouvrant",
+      "url": "https://www.leboncoin.fr/ad/voitures/3305736990",
+      "city": "Saint-Georges-des-Coteaux",
+      "year": 2000,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "17810",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 212720,
+      "price": 1990,
+      "firstPrice": 1990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 1990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3312259355": {
       "title": "Renault Twingo 1.2 60ch Cinetic Quickshift toit ouvrant",
       "url": "https://www.leboncoin.fr/ad/voitures/3312259355",
@@ -20433,6 +20467,74 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3319862205": {
+      "title": "Twingo 1 • Toit Ouvrant • Clim • Centralisation • Distribution NEUVE • [ CT OK ]",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319862205",
+      "city": "Montpellier",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "34090",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 224000,
+      "price": 2450,
+      "firstPrice": 2450,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 2450
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320251794": {
+      "title": "1996 renault twingo open air",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320251794",
+      "city": "Eysines",
+      "year": 1996,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "33320",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 194000,
+      "price": 4500,
+      "firstPrice": 4500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 4500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
