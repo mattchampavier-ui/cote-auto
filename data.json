@@ -8,17 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "porsche-boxster-986",
-          "renault-twingo-1"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "peugeot-206-rc",
           "renault-clio-2-rs"
         ],
@@ -311,6 +300,17 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "bmw-z3-19-20",
+          "vw-golf-4-gti-25"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -362,6 +362,7 @@
       "imports/2026-11-23/renault-megane-r26.json",
       "imports/2026-11-23/renault-twingo-1.json",
       "imports/2026-11-23/vw-golf-4-gti-25.json",
+      "imports/2026-11-30/bmw-z3-19-20.json",
       "imports/2026-11-30/citroen-saxo-vts.json",
       "imports/2026-11-30/peugeot-206-rc.json",
       "imports/2026-11-30/peugeot-208-gti-30th.json",
@@ -370,7 +371,8 @@
       "imports/2026-11-30/porsche-boxster-986.json",
       "imports/2026-11-30/porsche-boxster-987.json",
       "imports/2026-11-30/renault-clio-2-rs.json",
-      "imports/2026-11-30/renault-twingo-1.json"
+      "imports/2026-11-30/renault-twingo-1.json",
+      "imports/2026-11-30/vw-golf-4-gti-25.json"
     ]
   },
   "snapshots": {
@@ -4873,6 +4875,68 @@
           "prix hors marché": 2
         },
         "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 8,
+        "min": 6990,
+        "p25": 8223,
+        "median": 8650,
+        "p75": 8983,
+        "max": 9990,
+        "avgKm": 153000,
+        "medianKm": 154000,
+        "refKm": 130000.00000000001,
+        "refPrice": 8820,
+        "eurPer10kKm": 120,
+        "newListings": 4,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 54,
+        "priceDrops": [
+          {
+            "id": "3282799851",
+            "title": "Bmw z3 1.8l 115 ch - full options",
+            "url": "https://www.leboncoin.fr/ad/voitures/3282799851",
+            "from": 8990,
+            "to": 6990,
+            "totalDropPct": 22.2
+          },
+          {
+            "id": "3217262918",
+            "title": "BMW Z3 1.9 140cv",
+            "url": "https://www.leboncoin.fr/ad/voitures/3217262918",
+            "from": 9990,
+            "to": 7990,
+            "totalDropPct": 20
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3282799851",
+            "title": "Bmw z3 1.8l 115 ch - full options",
+            "url": "https://www.leboncoin.fr/ad/voitures/3282799851",
+            "price": 6990,
+            "km": 156000,
+            "year": 1997,
+            "city": "Narbonne",
+            "expected": 8530,
+            "discountPct": 18
+          }
+        ],
+        "proShare": 0.63,
+        "rejected": 12,
+        "rejectedReasons": {
+          "mot exclu « 2.8 »": 3,
+          "mot exclu « 3.0i »": 1,
+          "mot exclu « m roadster »": 2,
+          "mot exclu « coupe »": 2,
+          "mot exclu « 2.8i »": 1,
+          "prix aberrant": 1,
+          "prix hors marché": 2
+        },
+        "truncated": true
       }
     ],
     "alfa-156-v6": [
@@ -7029,6 +7093,45 @@
             "city": "Laval",
             "expected": 12000,
             "discountPct": 17
+          }
+        ],
+        "proShare": 0,
+        "rejected": 3,
+        "rejectedReasons": {
+          "mot exclu « tdi »": 3
+        },
+        "truncated": false
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 3,
+        "min": 10000,
+        "p25": 12000,
+        "median": 14000,
+        "p75": 14000,
+        "max": 14000,
+        "avgKm": 173000,
+        "medianKm": 172000,
+        "refKm": 200000.00000000003,
+        "refPrice": 14000,
+        "eurPer10kKm": null,
+        "newListings": 1,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 7,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3315902903",
+            "title": "Golf 4 gti anniversaire 25th",
+            "url": "https://www.leboncoin.fr/ad/voitures/3315902903",
+            "price": 10000,
+            "km": 196000,
+            "year": 2001,
+            "city": "Laval",
+            "expected": 14000,
+            "discountPct": 29
           }
         ],
         "proShare": 0,

@@ -31170,7 +31170,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3211730689": {
@@ -31232,34 +31232,32 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Manuelle",
-        "powerDin": "140",
-        "powerFiscal": "10",
-        "color": "Gris",
-        "doors": "2",
-        "seats": "2",
-        "vehicleType": "Autre",
-        "critair": "3",
         "zipcode": "85000",
-        "department": "Vendée",
-        "region": "Pays de la Loire",
+        "department": null,
+        "region": null,
         "images": null,
         "favorites": null,
-        "boosted": true,
-        "hasPhone": true,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
         "others": {}
       },
       "km": 154000,
-      "price": 9990,
+      "price": 7990,
       "firstPrice": 9990,
       "priceHistory": [
         {
           "date": "2026-10-01",
           "price": 9990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 7990
         }
       ],
       "firstSeen": "2026-08-10",
-      "lastSeen": "2026-10-01",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3220328214": {
@@ -32124,7 +32122,7 @@
         "expiresAt": null,
         "others": {}
       },
-      "km": 137000,
+      "km": 143000,
       "price": 9990,
       "firstPrice": 9990,
       "priceHistory": [
@@ -32134,7 +32132,7 @@
         }
       ],
       "firstSeen": "2026-09-03",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3262291982": {
@@ -32846,12 +32844,80 @@
       "lastSeen": "2026-11-23",
       "gone": null
     },
+    "3279581397": {
+      "title": "Bmw Z3",
+      "url": "https://www.leboncoin.fr/ad/voitures/3279581397",
+      "city": "Arras-sur-Rhône",
+      "year": 1998,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "07370",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 154000,
+      "price": 8800,
+      "firstPrice": 8800,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 8800
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3279625443": {
+      "title": "Vend z3 bmw",
+      "url": "https://www.leboncoin.fr/ad/voitures/3279625443",
+      "city": "Valentigney",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "25700",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 196200,
+      "price": 8300,
+      "firstPrice": 8300,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 8300
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3282799851": {
       "title": "Bmw z3 1.8l 115 ch - full options",
       "url": "https://www.leboncoin.fr/ad/voitures/3282799851",
       "city": "Narbonne",
       "year": 1997,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -32868,16 +32934,20 @@
         "others": {}
       },
       "km": 156000,
-      "price": 8990,
+      "price": 6990,
       "firstPrice": 8990,
       "priceHistory": [
         {
           "date": "2026-11-23",
           "price": 8990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 6990
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3283125826": {
@@ -33609,6 +33679,74 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3319973287": {
+      "title": "Belle BMW Z3 1.8i - DEJA EN COLLECTION",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319973287",
+      "city": "Valenciennes",
+      "year": 1996,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "59300",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 148000,
+      "price": 8990,
+      "firstPrice": 8990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 8990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320033196": {
+      "title": "BMW Z3 ROADSTER (E36) 1.9 118ch BVM5",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320033196",
+      "city": "Mentque-Nortbécourt",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "62890",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 169000,
+      "price": 8500,
+      "firstPrice": 8500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 8500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
@@ -45475,7 +45613,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3315902903": {
@@ -45509,7 +45647,41 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3317048978": {
+      "title": "Golf IV Gti 25 eme anniversaire",
+      "url": "https://www.leboncoin.fr/ad/voitures/3317048978",
+      "city": "Beauvais",
+      "year": 2001,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "60000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 172000,
+      "price": 14000,
+      "firstPrice": 14000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 14000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   }
