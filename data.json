@@ -8,16 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "porsche-boxster-987"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "porsche-boxster-986",
           "renault-twingo-1"
         ],
@@ -311,6 +301,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "peugeot-306-s16"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -365,6 +365,7 @@
       "imports/2026-11-30/citroen-saxo-vts.json",
       "imports/2026-11-30/peugeot-206-rc.json",
       "imports/2026-11-30/peugeot-208-gti-30th.json",
+      "imports/2026-11-30/peugeot-306-s16.json",
       "imports/2026-11-30/porsche-911-997.json",
       "imports/2026-11-30/porsche-boxster-986.json",
       "imports/2026-11-30/porsche-boxster-987.json",
@@ -4415,6 +4416,99 @@
           "mot obligatoire absent": 5,
           "mot exclu « cabriolet »": 1,
           "mot exclu « hdi »": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 13,
+        "min": 2999,
+        "p25": 6300,
+        "median": 9300,
+        "p75": 15500,
+        "max": 22900,
+        "avgKm": 178000,
+        "medianKm": 190000,
+        "refKm": 180000.00000000003,
+        "refPrice": 10520,
+        "eurPer10kKm": 680,
+        "newListings": 4,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 55,
+        "priceDrops": [
+          {
+            "id": "3306320859",
+            "title": "Peugeot 306 Le Mans S16",
+            "url": "https://www.leboncoin.fr/ad/voitures/3306320859",
+            "from": 18000,
+            "to": 16500,
+            "totalDropPct": 8.3
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3300590277",
+            "title": "Projet 306 S16 trackday",
+            "url": "https://www.leboncoin.fr/ad/voitures/3300590277",
+            "price": 2999,
+            "km": 200000,
+            "year": 1995,
+            "city": "Cholet",
+            "expected": 9160,
+            "discountPct": 67
+          },
+          {
+            "id": "3272452236",
+            "title": "306 S16 phase 1 BV6 / 167 cv",
+            "url": "https://www.leboncoin.fr/ad/voitures/3272452236",
+            "price": 6000,
+            "km": 165000,
+            "year": 1997,
+            "city": "Pithiviers",
+            "expected": 11540,
+            "discountPct": 48
+          },
+          {
+            "id": "3318774099",
+            "title": "306 s16 bv6",
+            "url": "https://www.leboncoin.fr/ad/voitures/3318774099",
+            "price": 4500,
+            "km": 210000,
+            "year": 2000,
+            "city": "Losne",
+            "expected": 8480,
+            "discountPct": 47
+          },
+          {
+            "id": "3261159396",
+            "title": "206 s16 Tracktool",
+            "url": "https://www.leboncoin.fr/ad/voitures/3261159396",
+            "price": 6300,
+            "km": 160500,
+            "year": 1999,
+            "city": "Le Broc",
+            "expected": 11840,
+            "discountPct": 47
+          },
+          {
+            "id": "3312497457",
+            "title": "306 2l s16",
+            "url": "https://www.leboncoin.fr/ad/voitures/3312497457",
+            "price": 8000,
+            "km": 179000,
+            "year": 1999,
+            "city": "Sainte-Rose",
+            "expected": 10580,
+            "discountPct": 24
+          }
+        ],
+        "proShare": 0,
+        "rejected": 7,
+        "rejectedReasons": {
+          "mot obligatoire absent": 6,
+          "mot exclu « cabriolet »": 1
         },
         "truncated": true
       }

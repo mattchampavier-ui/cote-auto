@@ -28706,7 +28706,7 @@
         }
       ],
       "firstSeen": "2026-09-03",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3261609180": {
@@ -28997,7 +28997,7 @@
         }
       ],
       "firstSeen": "2026-09-12",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3270051665": {
@@ -29276,7 +29276,7 @@
         }
       ],
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3273929462": {
@@ -30678,7 +30678,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3300849852": {
@@ -30712,7 +30712,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3303679666": {
@@ -30746,7 +30746,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3306320859": {
@@ -30771,16 +30771,20 @@
         "others": {}
       },
       "km": 113600,
-      "price": 18000,
+      "price": 16500,
       "firstPrice": 18000,
       "priceHistory": [
         {
           "date": "2026-11-23",
           "price": 18000
+        },
+        {
+          "date": "2026-11-30",
+          "price": 16500
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3311281516": {
@@ -30814,7 +30818,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3311979710": {
@@ -30882,7 +30886,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3315545828": {
@@ -30917,6 +30921,142 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3316684757": {
+      "title": "306 s16 bv6",
+      "url": "https://www.leboncoin.fr/ad/voitures/3316684757",
+      "city": "Audincthun",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "62560",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 218000,
+      "price": 10000,
+      "firstPrice": 10000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 10000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3316921355": {
+      "title": "Peugeot 306 s16/GTi 167cv bv6",
+      "url": "https://www.leboncoin.fr/ad/voitures/3316921355",
+      "city": "Orchamps",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "39700",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 125000,
+      "price": 15990,
+      "firstPrice": 15990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 15990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3318774099": {
+      "title": "306 s16 bv6",
+      "url": "https://www.leboncoin.fr/ad/voitures/3318774099",
+      "city": "Losne",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "21170",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 210000,
+      "price": 4500,
+      "firstPrice": 4500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 4500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320470884": {
+      "title": "306 s16 bv6",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320470884",
+      "city": "Surat",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "63720",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 74900,
+      "price": 22900,
+      "firstPrice": 22900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 22900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
