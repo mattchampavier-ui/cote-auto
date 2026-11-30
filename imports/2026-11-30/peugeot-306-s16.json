@@ -1,0 +1,22 @@
+{"vehicule": "peugeot-306-s16", "date": "2026-11-30", "total": 24, "annonces": [
+  {"id":"3320470884","titre":"306 s16 bv6","prix":22900,"km":74900,"annee":1999,"carburant":"Essence","boite":"Manuelle","ville":"Surat","cp":"63720","pro":false,"publiee":null},
+  {"id":"3306320859","titre":"Peugeot 306 Le Mans S16","prix":16500,"km":113600,"annee":1993,"carburant":"Essence","boite":"Manuelle","ville":"Saint-Maurice","cp":"94410","pro":false,"publiee":null},
+  {"id":"3287213165","titre":"Volkswagen Golf 2.0 115 CV GTI GTI EDITION","prix":8490,"km":195000,"annee":1995,"carburant":"Essence","boite":"Manuelle","ville":"Audincourt","cp":"25400","pro":true,"publiee":null},
+  {"id":"3318774099","titre":"306 s16 bv6","prix":4500,"km":210000,"annee":2000,"carburant":"Essence","boite":"Manuelle","ville":"Losne","cp":"21170","pro":false,"publiee":null},
+  {"id":"3305534320","titre":"Rover 200 216 gti 1.6 122 ct ok distri ok","prix":4990,"km":83300,"annee":1993,"carburant":"Essence","boite":"Manuelle","ville":"Chanteheux","cp":"54300","pro":true,"publiee":null},
+  {"id":"3318485870","titre":"306 1.8 16v ( Prévente )","prix":5000,"km":1261,"annee":2001,"carburant":"Essence","boite":"Manuelle","ville":"Beauvais","cp":"60000","pro":false,"publiee":null},
+  {"id":"3286767440","titre":"PEUGEOT 306 Cabriolet PININFARINA Série limitée ROLAND GARROS 1.8 8S 103 CH État Collection","prix":29900,"km":28000,"annee":1995,"carburant":"Essence","boite":"Manuelle","ville":"Exincourt","cp":"25400","pro":true,"publiee":null},
+  {"id":"3316921355","titre":"Peugeot 306 s16/GTi 167cv bv6","prix":15990,"km":125000,"annee":1999,"carburant":"Essence","boite":"Manuelle","ville":"Orchamps","cp":"39700","pro":false,"publiee":null},
+  {"id":"3316619837","titre":"Peugeot 306 XSi 2.0 16s 135ch - Distribution neuve","prix":5900,"km":205000,"annee":2000,"carburant":"Essence","boite":"Manuelle","ville":"Meudon","cp":"92190","pro":false,"publiee":null},
+  {"id":"3316684757","titre":"306 s16 bv6","prix":10000,"km":218000,"annee":1997,"carburant":"Essence","boite":"Manuelle","ville":"Audincthun","cp":"62560","pro":false,"publiee":null},
+  {"id":"3312497457","titre":"306 2l s16","prix":8000,"km":179000,"annee":1999,"carburant":"Essence","boite":"Automatique","ville":"Sainte-Rose","cp":"97439","pro":false,"publiee":null},
+  {"id":"3272452236","titre":"306 S16 phase 1 BV6 / 167 cv","prix":6000,"km":165000,"annee":1997,"carburant":"Essence","boite":"Manuelle","ville":"Pithiviers","cp":"45300","pro":false,"publiee":null},
+  {"id":"3311281516","titre":"Peugeot 306 s16","prix":7500,"km":192000,"annee":1996,"carburant":"Essence","boite":"Manuelle","ville":"Besançon","cp":"25000","pro":false,"publiee":null},
+  {"id":"3310023959","titre":"306 xsi entière ou pièce moteur ok","prix":2000,"km":250000,"annee":1997,"carburant":"Essence","boite":"Manuelle","ville":"Vesoul","cp":"70000","pro":false,"publiee":null},
+  {"id":"3268479738","titre":"106 S16 préparée","prix":13000,"km":255000,"annee":2001,"carburant":"Essence","boite":"Manuelle","ville":"Gray","cp":"70100","pro":false,"publiee":null},
+  {"id":"3306598333","titre":"Peugeot 306 essence","prix":4700,"km":240000,"annee":1998,"carburant":"Essence","boite":"Manuelle","ville":"Marseille","cp":"13001","pro":false,"publiee":null},
+  {"id":"3303679666","titre":"Peugeot 306 s16 bv6","prix":15500,"km":189990,"annee":1997,"carburant":"Essence","boite":"Manuelle","ville":"Villeneuve-Tolosane","cp":"31270","pro":false,"publiee":null},
+  {"id":"3261159396","titre":"206 s16 Tracktool","prix":6300,"km":160500,"annee":1999,"carburant":"Essence","boite":"Manuelle","ville":"Le Broc","cp":"06510","pro":false,"publiee":null},
+  {"id":"3300849852","titre":"306 s16","prix":9300,"km":231000,"annee":1996,"carburant":"Essence","boite":"Manuelle","ville":"Ernée","cp":"53500","pro":false,"publiee":null},
+  {"id":"3300590277","titre":"Projet 306 S16 trackday","prix":2999,"km":200000,"annee":1995,"carburant":"Essence","boite":"Manuelle","ville":"Cholet","cp":"49300","pro":false,"publiee":null}
+]}
