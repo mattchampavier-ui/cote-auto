@@ -7,15 +7,6 @@
       {
         "date": "2026-10-21",
         "source": "chrome",
-        "ok": [],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0,
-        "budgetReached": true
-      },
-      {
-        "date": "2026-10-21",
-        "source": "chrome",
         "ok": [
           "peugeot-208-gti-30th",
           "porsche-911-997",
@@ -324,6 +315,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "porsche-boxster-987"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -377,7 +378,8 @@
       "imports/2026-11-23/vw-golf-4-gti-25.json",
       "imports/2026-11-30/peugeot-208-gti-30th.json",
       "imports/2026-11-30/porsche-911-997.json",
-      "imports/2026-11-30/porsche-boxster-986.json"
+      "imports/2026-11-30/porsche-boxster-986.json",
+      "imports/2026-11-30/porsche-boxster-987.json"
     ]
   },
   "snapshots": {
@@ -2013,6 +2015,100 @@
         "rejected": 2,
         "rejectedReasons": {
           "mot obligatoire absent": 2
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 16,
+        "min": 24900,
+        "p25": 29423,
+        "median": 32845,
+        "p75": 36990,
+        "max": 48990,
+        "avgKm": 97000,
+        "medianKm": 98000,
+        "refKm": 80000,
+        "refPrice": 36190,
+        "eurPer10kKm": 1250,
+        "newListings": 8,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 55,
+        "priceDrops": [
+          {
+            "id": "3284158987",
+            "title": "PORSCHE BOXSTER 2.7i - 245 TYPE 987 CABRIOLET",
+            "url": "https://www.leboncoin.fr/ad/voitures/3284158987",
+            "from": 28499,
+            "to": 27499,
+            "totalDropPct": 6.8
+          },
+          {
+            "id": "3289237140",
+            "title": "Porsche BOXSTER S 987.2 Black Edition 3.4 320ch PDK – Noir – 55 044 km",
+            "url": "https://www.leboncoin.fr/ad/voitures/3289237140",
+            "from": 49990,
+            "to": 48990,
+            "totalDropPct": 2
+          },
+          {
+            "id": "3280631564",
+            "title": "PORSCHE BOXSTER 987 II 2.9i 255 CH PDK - IMMAT FRANCE",
+            "url": "https://www.leboncoin.fr/ad/voitures/3280631564",
+            "from": 34490,
+            "to": 33990,
+            "totalDropPct": 1.4
+          },
+          {
+            "id": "3295338779",
+            "title": "Vend Porsche Boxster 3.2 S de 2005",
+            "url": "https://www.leboncoin.fr/ad/voitures/3295338779",
+            "from": 33700,
+            "to": 31700,
+            "totalDropPct": 5.9
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3284158987",
+            "title": "PORSCHE BOXSTER 2.7i - 245 TYPE 987 CABRIOLET",
+            "url": "https://www.leboncoin.fr/ad/voitures/3284158987",
+            "price": 27499,
+            "km": 83000,
+            "year": 2008,
+            "city": "Élancourt",
+            "expected": 35820,
+            "discountPct": 23
+          },
+          {
+            "id": "3209897101",
+            "title": "PORSCHE BOXSTER S 987 3.2 Tiptronic 280 Ch Gris Atlas + Radar de recul",
+            "url": "https://www.leboncoin.fr/ad/voitures/3209897101",
+            "price": 27990,
+            "km": 98000,
+            "year": 2006,
+            "city": "Villenave-d'Ornon",
+            "expected": 33950,
+            "discountPct": 18
+          },
+          {
+            "id": "3282356823",
+            "title": "Porsche boxster 987 2.7 revise-aucun frais",
+            "url": "https://www.leboncoin.fr/ad/voitures/3282356823",
+            "price": 24900,
+            "km": 141000,
+            "year": 2007,
+            "city": "L'Isle-Adam",
+            "expected": 29760,
+            "discountPct": 16
+          }
+        ],
+        "proShare": 0.75,
+        "rejected": 4,
+        "rejectedReasons": {
+          "mot obligatoire absent": 4
         },
         "truncated": true
       }

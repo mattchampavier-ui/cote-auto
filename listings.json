@@ -13181,7 +13181,41 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3087069054": {
+      "title": "Porsche Boxster S 987-1 3.4 Cabriolet 295ch Boite manuelle, Climatisation automatique, Régulateur...",
+      "url": "https://www.leboncoin.fr/ad/voitures/3087069054",
+      "city": "Verfeil",
+      "year": 2008,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "31590",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 97500,
+      "price": 29990,
+      "firstPrice": 29990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 29990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3088114089": {
@@ -13341,6 +13375,40 @@
       ],
       "firstSeen": "2026-11-01",
       "lastSeen": "2026-11-02",
+      "gone": null
+    },
+    "3182523074": {
+      "title": "Porsche Boxster 987 S 3.2 280cv Boite manuelle",
+      "url": "https://www.leboncoin.fr/ad/voitures/3182523074",
+      "city": "Dammarie",
+      "year": 2005,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "28360",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 77700,
+      "price": 31500,
+      "firstPrice": 31500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 31500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3183639410": {
@@ -13612,6 +13680,40 @@
       "lastSeen": "2026-10-15",
       "gone": null,
       "description": "Boxster 987 2,4l 240ch \nKm 165800 évolutifs\n\nFlat 6, boîte mécanique 5 rapports.\nPeinture blanche carrera.\nLustrage carrosserie complet.\nNettoyage intérieur.\nJantes alu 17\"\nLevier vitesse court.\nCompteurs blanc.\nÉchappement sport.\nIntérieur tout cuir teraccota.\nSièges sports chauffants.\nWinddschott porsche.\nRétroviseurs électriques.\nRégulateur de vitesse.\nClimatisation automatique \nAutoradio Alpine Bluetooth, cd, écran tactile.\nPhares xénon \nPhares antibrouillard.\n\nVéhicule en très bon état, toujours stationné dans garage.\nRévision et vidange réalisée chez Porsche.\nBatterie neuve.\nCarnet d'entretien. \nLe contrôle technique sera réalisé pour la vente.\nCurieux s'abstenir."
+    },
+    "3209897101": {
+      "title": "PORSCHE BOXSTER S 987 3.2 Tiptronic 280 Ch Gris Atlas + Radar de recul",
+      "url": "https://www.leboncoin.fr/ad/voitures/3209897101",
+      "city": "Villenave-d'Ornon",
+      "year": 2006,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "33140",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 98000,
+      "price": 27990,
+      "firstPrice": 27990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 27990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
     },
     "3213120924": {
       "title": "Porsche Boxster 3.2 280 S TYPE 987",
@@ -14766,35 +14868,16 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Automatique",
-        "powerDin": "310 Ch",
-        "powerFiscal": "21 Cv",
-        "color": "Noir",
-        "doors": "2",
-        "seats": "2",
-        "vehicleType": "Cabriolet",
-        "critair": "1",
-        "version": "Boxster 3.4 S PDK",
-        "finition": "S",
-        "issuance": "11/2011",
-        "maintenance": "Carnet d'entretien disponible",
         "zipcode": "69330",
-        "department": "Rhône",
-        "region": "Rhône-Alpes",
-        "images": 13,
+        "department": null,
+        "region": null,
+        "images": null,
         "favorites": null,
-        "boosted": true,
-        "urgent": false,
-        "hasPhone": true,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
-        "others": {
-          "vehicle_technical_inspection_valid": "Oui",
-          "Équipements intérieurs": "4 roues motrices, Aide au stationnement, Climatisation, Jantes en alliage, Ordinateur de bord, Phares anti-brouillard, Système de navigation, Vitres électriques arrières, Volant chauffant",
-          "Permis": "Avec permis",
-          "VO récent": "false",
-          "custom_ref": "238",
-          "Importé": "true",
-          "spare_parts_availability": "Non renseignée"
-        }
+        "others": {}
       },
       "km": 74600,
       "price": 36990,
@@ -14806,7 +14889,7 @@
         }
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-10-15",
+      "lastSeen": "2026-11-30",
       "gone": null,
       "description": "Porsche Boxster S (987.2) 3.4 310ch PDK - Pack Chrono / Sport Design PCM cabriolet, noir, 21 cv, 2 portes, couleur intérieure : beige, première mise en circulation le 01/11/2011, garantie 6 mois.\n\nChez Hexagone Motors, nous sélectionnons, contrôlons et inspectons avec soin tous nos véhicules pour nous assurer de vous proposer des produits de qualité.\n\nNous vous proposons à la commande chez notre fournisseur cette magnifique Porsche Boxster S type 987.2 en boîte PDK, affichant seulement 74 600 km.\n\nNous précisons que le prix de vente du véhicule comprend l'inspection avant vente et le dossier complet de photos fourni par notre fournisseur, ainsi que toutes les démarches d'importation, d'homologation et de malus (si applicable).\n\nNe sont pas inclus en revanche les frais de carte grise, puisque dépendants de votre département d'immatriculation.\n\nN'hésitez pas à nous appeler pour en savoir + !\n\nCe superbe Boxster 987.2 est entre autres équipées des options et équipements suivants :\n\n- Sellerie intérieure cuir naturel beige\n\n- Pack Chrono Sport +\n\n- Volant 3 branches Sport Design avec palettes\n\n- Porsche Communication Management (PCM) avec module de communication\n\n- Sièges chauffants\n\n-"
     },
@@ -15682,6 +15765,40 @@
       "lastSeen": "2026-11-02",
       "gone": null
     },
+    "3278450095": {
+      "title": "PORSCHE BOXSTER 3.4i - 320 - BV PDK TYPE 987 II 2009 CABRIOLET S Black Edition",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278450095",
+      "city": "Sarre-Union",
+      "year": 2011,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "67260",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 105453,
+      "price": 44987,
+      "firstPrice": 44987,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 44987
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3278471112": {
       "title": "PORSCHE BOXSTER S 3.2i 280 CH TYPE 987 CABRIOLET BVM6-PACK CHRONO-BOSE-GARANTIE 12 MOIS-",
       "url": "https://www.leboncoin.fr/ad/voitures/3278471112",
@@ -15748,6 +15865,40 @@
       ],
       "firstSeen": "2026-11-01",
       "lastSeen": "2026-11-02",
+      "gone": null
+    },
+    "3278473565": {
+      "title": "PORSCHE BOXSTER 2.9i - BV PDK TYPE 987 II 2011 CABRIOLET",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278473565",
+      "city": "Saint-Jory",
+      "year": 2011,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "31790",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 66500,
+      "price": 36490,
+      "firstPrice": 36490,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 36490
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278728030": {
@@ -15912,7 +16063,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3279404639",
       "city": "Salon-de-Provence",
       "year": 2005,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -15938,7 +16089,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3279739780": {
@@ -16180,49 +16331,32 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Automatique",
-        "powerDin": "255 Ch",
-        "powerFiscal": "17 Cv",
-        "color": "Noir",
-        "doors": "2",
-        "seats": "2",
-        "vehicleType": "Cabriolet",
-        "critair": "2",
-        "history": "Véhicule importé",
-        "issuance": "04/2010",
         "zipcode": "69380",
-        "department": "Rhône",
-        "region": "Rhône-Alpes",
-        "images": 23,
+        "department": null,
+        "region": null,
+        "images": null,
         "favorites": null,
-        "boosted": true,
-        "urgent": false,
-        "hasPhone": true,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
-        "others": {
-          "vehicle_technical_inspection_valid": "Oui",
-          "Contrôle technique": "2027",
-          "Dommages": "Bon état général",
-          "Sellerie": "Tout cuir",
-          "Équipements intérieurs": "Climatisation, Sièges chauffants",
-          "Permis": "Avec permis",
-          "VO récent": "false",
-          "custom_ref": "1111-0002134",
-          "Importé": "true",
-          "vehicle_history_report_status": "visible",
-          "spare_parts_availability": "Non renseignée"
-        }
+        "others": {}
       },
       "km": 102000,
-      "price": 34490,
+      "price": 33990,
       "firstPrice": 34490,
       "priceHistory": [
         {
           "date": "2026-10-15",
           "price": 34490
+        },
+        {
+          "date": "2026-11-30",
+          "price": 33990
         }
       ],
       "firstSeen": "2026-10-02",
-      "lastSeen": "2026-10-15",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3281973414": {
@@ -16305,7 +16439,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3283262378": {
@@ -16445,7 +16579,7 @@
         "others": {}
       },
       "km": 83000,
-      "price": 28499,
+      "price": 27499,
       "firstPrice": 29499,
       "priceHistory": [
         {
@@ -16455,10 +16589,14 @@
         {
           "date": "2026-10-21",
           "price": 28499
+        },
+        {
+          "date": "2026-11-30",
+          "price": 27499
         }
       ],
       "firstSeen": "2026-10-07",
-      "lastSeen": "2026-10-21",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3284607283": {
@@ -16958,16 +17096,20 @@
         "others": {}
       },
       "km": 55044,
-      "price": 49990,
+      "price": 48990,
       "firstPrice": 49990,
       "priceHistory": [
         {
           "date": "2026-11-02",
           "price": 49990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 48990
         }
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3292287451": {
@@ -17060,16 +17202,20 @@
         "others": {}
       },
       "km": 130000,
-      "price": 33700,
+      "price": 31700,
       "firstPrice": 33700,
       "priceHistory": [
         {
           "date": "2026-11-02",
           "price": 33700
+        },
+        {
+          "date": "2026-11-30",
+          "price": 31700
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3296827477": {
@@ -17376,6 +17522,108 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3318261703": {
+      "title": "PORSCHE BOXSTER 2.7i - 240 TYPE 987 - IMS ET EMBRAYAGE OK",
+      "url": "https://www.leboncoin.fr/ad/voitures/3318261703",
+      "city": "Lattes",
+      "year": 2005,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "34970",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 111215,
+      "price": 29900,
+      "firstPrice": 29900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 29900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3318286415": {
+      "title": "Porsche Boxster S 987 3.4 i 295 ch Tiptronic 59 000 kms + Bleu cobalt + Pack Sport Chrono + Cuir gris pierre",
+      "url": "https://www.leboncoin.fr/ad/voitures/3318286415",
+      "city": "Villenave-d'Ornon",
+      "year": 2008,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "33140",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 59000,
+      "price": 36990,
+      "firstPrice": 36990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 36990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320534103": {
+      "title": "Porsche Boxster S 987.2 PDK - Entretien complet, factures et carnet - Origine France",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320534103",
+      "city": "Bordeaux",
+      "year": 2009,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "33000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 133000,
+      "price": 34990,
+      "firstPrice": 34990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 34990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
