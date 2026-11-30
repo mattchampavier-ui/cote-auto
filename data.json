@@ -8,17 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "peugeot-206-rc",
-          "renault-clio-2-rs"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "citroen-saxo-vts",
           "peugeot-306-s16"
         ],
@@ -311,6 +300,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "alfa-156-v6"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -362,6 +361,7 @@
       "imports/2026-11-23/renault-megane-r26.json",
       "imports/2026-11-23/renault-twingo-1.json",
       "imports/2026-11-23/vw-golf-4-gti-25.json",
+      "imports/2026-11-30/alfa-156-v6.json",
       "imports/2026-11-30/bmw-z3-19-20.json",
       "imports/2026-11-30/citroen-saxo-vts.json",
       "imports/2026-11-30/peugeot-206-rc.json",
@@ -5273,6 +5273,68 @@
           }
         ],
         "proShare": 0,
+        "rejected": 6,
+        "rejectedReasons": {
+          "mot exclu « gta »": 5,
+          "mot obligatoire absent": 1
+        },
+        "truncated": false
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 8,
+        "min": 2200,
+        "p25": 4975,
+        "median": 6200,
+        "p75": 6518,
+        "max": 7990,
+        "avgKm": 188000,
+        "medianKm": 189000,
+        "refKm": 200000.00000000003,
+        "refPrice": 6200,
+        "eurPer10kKm": null,
+        "newListings": 1,
+        "sold": 1,
+        "soldMedianDays": 41,
+        "activeMedianAge": 7,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3303315381",
+            "title": "Alfa 156 v6 2.5 gpl",
+            "url": "https://www.leboncoin.fr/ad/voitures/3303315381",
+            "price": 2200,
+            "km": 200000,
+            "year": 1999,
+            "city": "Romans",
+            "expected": 6200,
+            "discountPct": 65
+          },
+          {
+            "id": "3212500586",
+            "title": "ALFA ROMEO 156 2.5 V6 24V BOÎTE AUTOMATIQUE 195cv COMPLÈTEMENT RÉVISÉ",
+            "url": "https://www.leboncoin.fr/ad/voitures/3212500586",
+            "price": 4900,
+            "km": 147000,
+            "year": 2001,
+            "city": "Blotzheim",
+            "expected": 6200,
+            "discountPct": 21
+          },
+          {
+            "id": "3312957884",
+            "title": "Alfa 156 V6 SW",
+            "url": "https://www.leboncoin.fr/ad/voitures/3312957884",
+            "price": 5000,
+            "km": 167000,
+            "year": 2002,
+            "city": "Rouen",
+            "expected": 6200,
+            "discountPct": 19
+          }
+        ],
+        "proShare": 0.25,
         "rejected": 6,
         "rejectedReasons": {
           "mot exclu « gta »": 5,

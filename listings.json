@@ -33791,7 +33791,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3212500586",
       "city": "Blotzheim",
       "year": 2001,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-10-12",
       "details": {
         "fuel": "Essence",
@@ -33817,7 +33817,7 @@
         }
       ],
       "firstSeen": "2026-08-10",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3222893175": {
@@ -33855,16 +33855,16 @@
         }
       ],
       "firstSeen": "2026-08-25",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null,
       "description": "Magnifique Alfa Romeo 156 équipée du légendaire V6 Busso 2.5 24V atmosphérique (192 ch), un moteur recherché pour sa sonorité exceptionnelle et son caractère unique.\n\n200 000 km – boîte manuelle – très bel état général.\n\nVéhicule importé de Suisse, avec historique et factures d’entretien disponibles.\n\nNombreux travaux récents réalisés :\n\n* Ligne d’échappement Ragazzon\n* Ressorts Eibach neufs\n* Train avant révisé (rotules, articulations…)\n* Pompe à essence neuve\n* Joints de couvre-culasse remplacés\n* Entretien et vidange réalisés\n* Récepteur d’embrayage remplacé\n\nPoints forts :\n\n* Sellerie tout cuir\n* 4 pneus neufs Michelin Pilot Sport 5\n* Factures d’entretien disponibles\n* Véhicule non fumeur\n* Contrôle technique favorable du 23/07/2026, valable jusqu’en 2028\n* Rien à prévoir\n\nUne vraie Alfa plaisir avec le célèbre moteur Busso, idéale pour passionné, amateur de youngtimer ou collectionneur. Véhicule fiable, entretenu et prêt à prendre la route.\n\nPrix : 8 800 €\nContact sérieux uniquement."
     },
     "3237198858": {
-      "title": "Alfa romeo 156 2.5 v6 24v",
+      "title": "Alfa Romeo 156 156 2.5 V6 24V",
       "url": "https://www.leboncoin.fr/ad/voitures/3237198858",
       "city": "Abbeville",
       "year": 1998,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-10-31",
       "details": {
         "fuel": "Essence",
@@ -33890,7 +33890,7 @@
         }
       ],
       "firstSeen": "2026-07-22",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null,
       "description": "L'Agence TransakAuto ABBEVILLE, société spécialisée en courtage automobile, 1er réseau d'intermédiation automobile auprès des particuliers avec + de 180 agences en France depuis 2011, vous propose ce véhicule Alfa Romeo, 156, Bleu, 14 chevaux fiscaux, 4 portes, 196 500 km.\n \n⚠ 🔦 Véhicule visible uniquement sur rdv à l'agence TransakAuto ABBEVILLE, du mardi au samedi de Lundi - Vendredi 10h - 19h\nSamedi 10h - 18h\n \nVéhicule en dépôt-vente [non stocké sur place]. Visible uniquement sur rendez-vous dans votre agence après avoir appelé le commercial pour valider les modalités de la visite.\n \n⚙ Garantie mécanique possible de 6 à 36 mois.\n(Une garantie minimale de 3 mois est comprise dans les frais d'intermédiation – voir conditions en agence)\n \n🤝 Véhicule avec factures d'entretien et historique\nVéhicule nettoyé intérieur et extérieur par préparateur pro pour la vente.\n \n⚠ Des erreurs pouvant se glisser dans nos annonces, merci de nous contacter, le descriptif est non contractuel et nous vous invitons à consulter nos conditions générales de prestations ([URL masquée pour votre sécurité]).\n \n📸 Plus de photos sur demande.\n \n🔦 Prix hors carte grise 6490 €\n🤝 Cout de l'intermédiation (fr"
     },
@@ -34140,7 +34140,7 @@
       ],
       "firstSeen": "2026-10-17",
       "lastSeen": "2026-11-23",
-      "gone": null
+      "gone": "2026-11-30"
     },
     "3294145476": {
       "title": "Alfa Roméo 156 2.5 V6 24 192cv",
@@ -34241,7 +34241,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3305075963": {
@@ -34275,7 +34275,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3312957884": {
@@ -34309,7 +34309,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3314211436": {
@@ -34343,7 +34343,41 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3317097329": {
+      "title": "Alfa romeo 156 2.5 v6 busso – boîte manuelle – 182 000 km",
+      "url": "https://www.leboncoin.fr/ad/voitures/3317097329",
+      "city": "Château-Thierry",
+      "year": 1998,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "02400",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 182200,
+      "price": 6400,
+      "firstPrice": 6400,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 6400
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
