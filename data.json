@@ -8,17 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "citroen-saxo-vts",
-          "peugeot-306-s16"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "bmw-z3-19-20",
           "vw-golf-4-gti-25"
         ],
@@ -310,6 +299,17 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "mazda-mx5-na",
+          "peugeot-205-gti"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -364,6 +364,8 @@
       "imports/2026-11-30/alfa-156-v6.json",
       "imports/2026-11-30/bmw-z3-19-20.json",
       "imports/2026-11-30/citroen-saxo-vts.json",
+      "imports/2026-11-30/mazda-mx5-na.json",
+      "imports/2026-11-30/peugeot-205-gti.json",
       "imports/2026-11-30/peugeot-206-rc.json",
       "imports/2026-11-30/peugeot-208-gti-30th.json",
       "imports/2026-11-30/peugeot-306-s16.json",
@@ -5781,6 +5783,78 @@
           "prix hors marché": 1
         },
         "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 19,
+        "min": 4750,
+        "p25": 10500,
+        "median": 11990,
+        "p75": 13945,
+        "max": 15900,
+        "avgKm": 188000,
+        "medianKm": 174000,
+        "refKm": 160000,
+        "refPrice": 12850,
+        "eurPer10kKm": 350,
+        "newListings": 13,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 56,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3240452500",
+            "title": "MX 5 ou échange",
+            "url": "https://www.leboncoin.fr/ad/voitures/3240452500",
+            "price": 4750,
+            "km": 230333,
+            "year": 1998,
+            "city": "Chelles",
+            "expected": 10370,
+            "discountPct": 54
+          },
+          {
+            "id": "3316297601",
+            "title": "Mazda mx5 1990",
+            "url": "https://www.leboncoin.fr/ad/voitures/3316297601",
+            "price": 6800,
+            "km": 305976,
+            "year": 1990,
+            "city": "Poitiers",
+            "expected": 9620,
+            "discountPct": 29
+          },
+          {
+            "id": "3320197810",
+            "title": "Mazda MX5 na",
+            "url": "https://www.leboncoin.fr/ad/voitures/3320197810",
+            "price": 9200,
+            "km": 199850,
+            "year": 1996,
+            "city": "Andolsheim",
+            "expected": 11440,
+            "discountPct": 20
+          },
+          {
+            "id": "3319844492",
+            "title": "Mazda mx5 na 1.6l 115cv 198 700kms rouge",
+            "url": "https://www.leboncoin.fr/ad/voitures/3319844492",
+            "price": 9490,
+            "km": 198700,
+            "year": 1990,
+            "city": "Vallières-sur-Fier",
+            "expected": 11480,
+            "discountPct": 17
+          }
+        ],
+        "proShare": 0.42,
+        "rejected": 1,
+        "rejectedReasons": {
+          "mot exclu « nb »": 1
+        },
+        "truncated": true
       }
     ],
     "peugeot-205-gti": [
@@ -6140,6 +6214,96 @@
         "rejected": 4,
         "rejectedReasons": {
           "mot obligatoire absent": 4
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 14,
+        "min": 9900,
+        "p25": 16950,
+        "median": 20495,
+        "p75": 23993,
+        "max": 29900,
+        "avgKm": 169000,
+        "medianKm": 179000,
+        "refKm": 190000.00000000003,
+        "refPrice": 19950,
+        "eurPer10kKm": 190,
+        "newListings": 7,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 56,
+        "priceDrops": [
+          {
+            "id": "3289542945",
+            "title": "PEUGEOT 205 GTI 1.6 115ch – Collection / Boîte Manuelle 5 / Peinture Métallisée",
+            "url": "https://www.leboncoin.fr/ad/voitures/3289542945",
+            "from": 14990,
+            "to": 14490,
+            "totalDropPct": 3.3
+          },
+          {
+            "id": "3219736796",
+            "title": "Peugeot 205 1.9i GTi",
+            "url": "https://www.leboncoin.fr/ad/voitures/3219736796",
+            "from": 31900,
+            "to": 29900,
+            "totalDropPct": 6.3
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3320467987",
+            "title": "205 gti",
+            "url": "https://www.leboncoin.fr/ad/voitures/3320467987",
+            "price": 9900,
+            "km": 153000,
+            "year": 1988,
+            "city": "Blois",
+            "expected": 20650,
+            "discountPct": 52
+          },
+          {
+            "id": "3276953458",
+            "title": "Peugeot 205 GTi 1.6 i 115 ch Phase 1 - 08/1987 - Sellerie Monaco - Très bel état",
+            "url": "https://www.leboncoin.fr/ad/voitures/3276953458",
+            "price": 14990,
+            "km": 185699,
+            "year": 1987,
+            "city": "Saint-Étienne",
+            "expected": 20040,
+            "discountPct": 25
+          },
+          {
+            "id": "3289542945",
+            "title": "PEUGEOT 205 GTI 1.6 115ch – Collection / Boîte Manuelle 5 / Peinture Métallisée",
+            "url": "https://www.leboncoin.fr/ad/voitures/3289542945",
+            "price": 14490,
+            "km": 310000,
+            "year": 1990,
+            "city": "Venerque",
+            "expected": 18940,
+            "discountPct": 23
+          },
+          {
+            "id": "3320457286",
+            "title": "205 Gti 105cv",
+            "url": "https://www.leboncoin.fr/ad/voitures/3320457286",
+            "price": 16600,
+            "km": 204000,
+            "year": 1984,
+            "city": "Obernai",
+            "expected": 19690,
+            "discountPct": 16
+          }
+        ],
+        "proShare": 0.71,
+        "rejected": 6,
+        "rejectedReasons": {
+          "mot obligatoire absent": 5,
+          "mot exclu « replique »": 1
         },
         "truncated": true
       }

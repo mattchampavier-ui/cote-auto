@@ -34382,12 +34382,46 @@
     }
   },
   "mazda-mx5-na": {
+    "3167323024": {
+      "title": "MX5 NA de 1991",
+      "url": "https://www.leboncoin.fr/ad/voitures/3167323024",
+      "city": "Saint-Christol-lez-Alès",
+      "year": 1991,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "30380",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 244660,
+      "price": 11000,
+      "firstPrice": 11000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 11000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3191632844": {
       "title": "Mazda mx5",
       "url": "https://www.leboncoin.fr/ad/voitures/3191632844",
       "city": "Damazan",
       "year": 1990,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-11-02",
       "description": "Je vends ma Mazda MX-5 de 1990, un cabriolet sportif et agile.\nVéritable youngtimer \n\n- Marque : Mazda\n- Modèle : MX-5\n- Année : 1990\n- Kilométrage : 149 400 km\n- Motorisation : 115 Ch\n- Carburant : Essence\n- Boîte de vitesses : Manuelle\n- Nombre de portes : 2\n- Nombre de sièges : 2\n- Couleur : Rouge\nRévision pour la vente avec 4 pneus neuf.\n\nN'hésitez pas à me contacter pour plus d'informations ou pour organiser un essai.",
       "details": {
@@ -34414,7 +34448,7 @@
         }
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3197726433": {
@@ -34537,7 +34571,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3199317557",
       "city": "Avrainville",
       "year": 1991,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-10-30",
       "description": "Mazda Miata 1.6 – Cabriolet (1991 – Marché Europe)\n\nCatégorie : Roadster / Cabriolet 2 portes\nVersion : AUNA02 – Adaptée au marché européen\nDate de fabrication : 20 septembre 1990\nAnnée modèle : 1991\nCarburant : Essence\nTransmission : Manuelle 5 rapports\nCylindrée : 1 600 cm³\nMoteur : 4 cylindres en ligne – Double arbre à cames en tête (DOHC)\nPuissance estimée : env. 115 ch\nTraction : Propulsion (RWD)\nDifférentiel : autobloquant (L.S. Diff)\nFreinage : 4 freins à disques\nABS : Non équipé (W/O A. Lock Brake)\nNorme d’émission : Conforme au standard européen (version CALIF d’origine adaptée)\nDirection : à gauche (LHD)\n\nÉquipements et options\n\nCabriolet à capote souple manuelle\n\nClimatisation d’origine Mazda\n\nJantes aluminium 14’’ d’origine\n\nIntérieur tissu (coloris NA0)\n\nVolant sport 3 branches\n\nSièges baquets avec appuie-tête intégré\n\nVitres manuelles\n\nDirection assistée\n\nSystème audio Mazda d’origine\n\nCompteur gradué en km/h (spécification Europe)\n\nCouleur extérieure : SU (Rouge vif  )\n\nOPTIONS ET ÉQUIPEMENTS :\nAudio - Télécommunications :\n  - Radio CD\n\nIntérieur :\n  - Climatisation manuelle\n  - Direction assistée\n  - Vitres électriques",
       "details": {
@@ -34564,7 +34598,7 @@
         }
       ],
       "firstSeen": "2025-10-25",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3203841842": {
@@ -34696,7 +34730,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3222225914",
       "city": "Cherbourg-en-Cotentin",
       "year": 1997,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-11-02",
       "details": {
         "fuel": "Essence",
@@ -34722,7 +34756,7 @@
         }
       ],
       "firstSeen": "2026-08-24",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3227901009": {
@@ -35063,6 +35097,40 @@
       "lastSeen": "2026-10-15",
       "gone": null
     },
+    "3240452500": {
+      "title": "MX 5 ou échange",
+      "url": "https://www.leboncoin.fr/ad/voitures/3240452500",
+      "city": "Chelles",
+      "year": 1998,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "77500",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 230333,
+      "price": 4750,
+      "firstPrice": 4750,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 4750
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3244010388": {
       "title": "Mazda MX5 NA 1.6 90cv 1996",
       "url": "https://www.leboncoin.fr/ad/voitures/3244010388",
@@ -35143,7 +35211,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3257249738",
       "city": "Saint-Médard-en-Jalles",
       "year": 1993,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-10-27",
       "details": {
         "fuel": "Essence",
@@ -35173,7 +35241,41 @@
         }
       ],
       "firstSeen": "2026-08-26",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3258374626": {
+      "title": "Mazda mx5 na 1997",
+      "url": "https://www.leboncoin.fr/ad/voitures/3258374626",
+      "city": "Bagnols-sur-Cèze",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "30200",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 240600,
+      "price": 12000,
+      "firstPrice": 12000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 12000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3258711810": {
@@ -36699,7 +36801,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3287029218",
       "city": "Cambrai",
       "year": 1998,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-10-29",
       "details": {
         "fuel": "Essence",
@@ -36725,7 +36827,7 @@
         }
       ],
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3287100326": {
@@ -37154,6 +37256,74 @@
       "lastSeen": "2026-11-02",
       "gone": null
     },
+    "3301510841": {
+      "title": "Mx5 na",
+      "url": "https://www.leboncoin.fr/ad/voitures/3301510841",
+      "city": "Pierrerue",
+      "year": 1991,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "04300",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 174100,
+      "price": 11600,
+      "firstPrice": 11600,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 11600
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3310254593": {
+      "title": "Mazda Mx5 Miata 1.8 NA 130ch rare parfait état",
+      "url": "https://www.leboncoin.fr/ad/voitures/3310254593",
+      "city": "Saint-Nom-la-Bretèche",
+      "year": 1994,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "78860",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 212061,
+      "price": 14900,
+      "firstPrice": 14900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 14900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3311101462": {
       "title": "Mx5 na 115 postert",
       "url": "https://www.leboncoin.fr/ad/voitures/3311101462",
@@ -37525,7 +37695,279 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3316928672": {
+      "title": "À vendre mazda Mx5",
+      "url": "https://www.leboncoin.fr/ad/voitures/3316928672",
+      "city": "Gassin",
+      "year": 1991,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "83580",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 162600,
+      "price": 15500,
+      "firstPrice": 15500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 15500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3317536165": {
+      "title": "Mazda mx5 na 1.8l 130cv rouge 151800kms",
+      "url": "https://www.leboncoin.fr/ad/voitures/3317536165",
+      "city": "Vallières-sur-Fier",
+      "year": 1995,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "74150",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 151800,
+      "price": 14990,
+      "firstPrice": 14990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 14990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3317540032": {
+      "title": "Mazda mx5 na 1.6l 115cv + hard top noire 138 100kms",
+      "url": "https://www.leboncoin.fr/ad/voitures/3317540032",
+      "city": "Vallières-sur-Fier",
+      "year": 1992,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "74150",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 138100,
+      "price": 14990,
+      "firstPrice": 14990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 14990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3318397212": {
+      "title": "Mazda MX5 na",
+      "url": "https://www.leboncoin.fr/ad/voitures/3318397212",
+      "city": "Les Andelys",
+      "year": 1991,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "27700",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 200000,
+      "price": 12500,
+      "firstPrice": 12500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 12500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319377565": {
+      "title": "Mazda mx5 NA",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319377565",
+      "city": "Saint-Domineuc",
+      "year": 1996,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "35190",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 170000,
+      "price": 12500,
+      "firstPrice": 12500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 12500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319538768": {
+      "title": "Mazda mx5 na 1992",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319538768",
+      "city": "Béthune",
+      "year": 1992,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "62400",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 280000,
+      "price": 10000,
+      "firstPrice": 10000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 10000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319844492": {
+      "title": "Mazda mx5 na 1.6l 115cv 198 700kms rouge",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319844492",
+      "city": "Vallières-sur-Fier",
+      "year": 1990,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "74150",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 198700,
+      "price": 9490,
+      "firstPrice": 9490,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 9490
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320197810": {
+      "title": "Mazda MX5 na",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320197810",
+      "city": "Andolsheim",
+      "year": 1996,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "68280",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 199850,
+      "price": 9200,
+      "firstPrice": 9200,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 9200
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
@@ -37582,7 +38024,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3175837683",
       "city": "La Rochelle",
       "year": 1991,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-08-17",
       "description": "PEUGEOT 205 GTI 1.9 – 130 CH\nVert Sorento • 3 portes • Toit ouvrant • Moteur refait à neuf\nUne véritable icône automobile française dans une configuration particulièrement séduisante.\nCette Peugeot 205 GTI 1.9 de 130 ch, mise en circulation le 02/09/1991, se présente dans son emblématique teinte Vert Sorento et bénéficie d'un moteur entièrement refait à neuf.\n🔥 MOTEUR & TRAVAUX\nMoteur refait à neuf\nEnviron 500 km depuis la réfection\n8 000 € de travaux réalisés\nFacture disponible\nListe détaillée des éléments remplacés fournie\nRévision effectuée\nUn travail important a été réalisé sur la mécanique, permettant de repartir sur une base saine.\n🟢 CONFIGURATION\nFinition GTI 1.9\n130 ch\nTeinte Vert Sorento\n3 portes\nToit ouvrant\nJantes 15 pouces\nSellerie tissu & cuir\nVolant cuir\nLevier de vitesse cuir\nLogo 1.9 sur les montants des custodes arrière\n✨ ÉQUIPEMENTS\nVitres avant électriques\nAutoradio installé pour la vente\nVolant et levier de vitesse en cuir\nToit ouvrant\nJantes 15\"\nSellerie tissu & cuir\n📋 HISTORIQUE & INFORMATIONS\nPremière mise en circulation : 02/09/1991\nKilométrage châssis : 222 000 km\nMoteur refait à neuf : environ 500 km\n2 clés disponibles\nRévision effectuée\nFacture des tra",
       "details": {
@@ -37609,7 +38051,7 @@
         }
       ],
       "firstSeen": "2026-08-17",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3199378668": {
@@ -37781,7 +38223,7 @@
       "gone": null
     },
     "3219478595": {
-      "title": "Peugeot 205 1,6L GTI PROPRIETAIRE DEPUIS 1992 + Distribution faite + essieu arrière changé",
+      "title": "Peugeot 205 1.6 113 ch BVM5 GTI",
       "url": "https://www.leboncoin.fr/ad/voitures/3219478595",
       "city": "Malemort",
       "year": 1989,
@@ -37811,7 +38253,7 @@
         }
       ],
       "firstSeen": "2026-06-19",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3219736796": {
@@ -37836,16 +38278,20 @@
         "others": {}
       },
       "km": 132880,
-      "price": 31900,
+      "price": 29900,
       "firstPrice": 31900,
       "priceHistory": [
         {
           "date": "2026-10-21",
           "price": 31900
+        },
+        {
+          "date": "2026-11-30",
+          "price": 29900
         }
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-10-21",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3226018309": {
@@ -38408,7 +38854,7 @@
       "description": "PEUGEOT 205 – CONFIGURATION COMPLÈTE GTI 1.9 130CH \n5 portes \nMoteur d’origine caisse d’origine \nHistovec disponible avec suivie kilométrage \nCaisse provenant d’une 205 Griffe . \n\n205 totalisant 105 550 km, entièrement montée en configuration GTI 1.9 130 ch :\nToit ouvrant intacte ! \n\n* Moteur 1.9 GTI 130ch\n* Boîte GTI 1.9\n* Ligne complète GTI 1.9\n* Éléments et configuration GTI 1.9\n* Jantes neuf avec pneus neufs\n* Carrosserie refaite à neuf avec factures & Garantie \n* Contrôle technique de moins de 6 mois\n\nMoteur en excellent état, tourne parfaitement.\n\nÀ prévoir :\n-amortisseurs arrière \n- intérieur à remplacer si souhaité car l’intérieur actuel provient d’une 205 Turbo D.\n\nTrès belle base, saine et propre, idéale pour passionné de 205.\n\nCe n’est pas une GTI sortie d’usine mais une 205 montée en configuration complète GTI 1.9.\n\nCarte grise ok \n\nPrix négociable\nÉchange possible étudie toute proposition"
     },
     "3270026235": {
-      "title": "Peugeot 205 gti 1.6l 115 cv",
+      "title": "Peugeot 205 GTI 1.6L 115 CV - Restauration complète",
       "url": "https://www.leboncoin.fr/ad/voitures/3270026235",
       "city": "Montceau-les-Mines",
       "year": 1988,
@@ -38418,29 +38864,16 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Manuelle",
-        "powerDin": "8 Ch",
-        "powerFiscal": "99 Cv",
-        "color": "Rouge",
-        "doors": "3",
-        "seats": "4",
-        "vehicleType": "Citadine",
-        "issuance": "07/1988",
         "zipcode": "71300",
-        "department": "Saône-et-Loire",
-        "region": "Bourgogne",
-        "images": 38,
+        "department": null,
+        "region": null,
+        "images": null,
         "favorites": null,
-        "boosted": true,
-        "urgent": false,
-        "hasPhone": true,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
-        "others": {
-          "VO récent": "false",
-          "custom_ref": "508623",
-          "Importé": "true",
-          "vehicle_history_report_status": "visible",
-          "spare_parts_availability": "Non renseignée"
-        }
+        "others": {}
       },
       "km": 230000,
       "price": 19990,
@@ -38452,7 +38885,7 @@
         }
       ],
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-10-15",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3270139360": {
@@ -38808,6 +39241,40 @@
       "lastSeen": "2026-10-01",
       "gone": null
     },
+    "3273792041": {
+      "title": "Peugeot 205 GTI 1900 grN Vhc",
+      "url": "https://www.leboncoin.fr/ad/voitures/3273792041",
+      "city": "Aurillac",
+      "year": 1987,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "15000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 29400,
+      "price": 20000,
+      "firstPrice": 20000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 20000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3273983702": {
       "title": "205 gti mi16",
       "url": "https://www.leboncoin.fr/ad/voitures/3273983702",
@@ -39034,7 +39501,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3276172426": {
@@ -39114,6 +39581,40 @@
       "lastSeen": "2026-10-15",
       "gone": null,
       "description": "205 gti comme neuve , mais est resté au garage pendant 6 mois sans démarrer,  démarrer et roule sans soucis mais depuis brouté un peu,  tableau de bord fissuré mais le restant nickel toute les photos et factures de la restauration,  plus d'informations par téléphone"
+    },
+    "3276953458": {
+      "title": "Peugeot 205 GTi 1.6 i 115 ch Phase 1 - 08/1987 - Sellerie Monaco - Très bel état",
+      "url": "https://www.leboncoin.fr/ad/voitures/3276953458",
+      "city": "Saint-Étienne",
+      "year": 1987,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "42000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 185699,
+      "price": 14990,
+      "firstPrice": 14990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 14990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
     },
     "3278135099": {
       "title": "Peugeot 205 gti",
@@ -40616,17 +41117,21 @@
         "expiresAt": null,
         "others": {}
       },
-      "km": 140900,
-      "price": 14990,
+      "km": 310000,
+      "price": 14490,
       "firstPrice": 14990,
       "priceHistory": [
         {
           "date": "2026-11-02",
           "price": 14990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 14490
         }
       ],
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3291560773": {
@@ -40796,7 +41301,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3298081775": {
@@ -41037,6 +41542,74 @@
       "lastSeen": "2026-11-23",
       "gone": null
     },
+    "3308635474": {
+      "title": "Peugeot 205 1.6 113 ch BVM5 GTI",
+      "url": "https://www.leboncoin.fr/ad/voitures/3308635474",
+      "city": "Le Mans",
+      "year": 1990,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "72100",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 140000,
+      "price": 24990,
+      "firstPrice": 24990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 24990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3311505805": {
+      "title": "Peugeot 205 GTI 1.6 115 3P",
+      "url": "https://www.leboncoin.fr/ad/voitures/3311505805",
+      "city": "Les Fins",
+      "year": 1989,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "25500",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 250037,
+      "price": 18000,
+      "firstPrice": 18000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 18000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3315110950": {
       "title": "205 gti",
       "url": "https://www.leboncoin.fr/ad/voitures/3315110950",
@@ -41273,6 +41846,108 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3320386266": {
+      "title": "Peugeot 205 GTI / 1,9L / très bonne état",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320386266",
+      "city": "La Celle-Saint-Cloud",
+      "year": 1991,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "78170",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 225000,
+      "price": 20990,
+      "firstPrice": 20990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 20990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320457286": {
+      "title": "205 Gti 105cv",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320457286",
+      "city": "Obernai",
+      "year": 1984,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "67210",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 204000,
+      "price": 16600,
+      "firstPrice": 16600,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 16600
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320467987": {
+      "title": "205 gti",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320467987",
+      "city": "Blois",
+      "year": 1988,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "41000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 153000,
+      "price": 9900,
+      "firstPrice": 9900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 9900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
