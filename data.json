@@ -8,16 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "peugeot-208-gti-30th"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "porsche-911-997"
         ],
         "empty": [],
@@ -310,6 +300,17 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "peugeot-206-rc",
+          "renault-clio-2-rs"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -361,10 +362,12 @@
       "imports/2026-11-23/renault-megane-r26.json",
       "imports/2026-11-23/renault-twingo-1.json",
       "imports/2026-11-23/vw-golf-4-gti-25.json",
+      "imports/2026-11-30/peugeot-206-rc.json",
       "imports/2026-11-30/peugeot-208-gti-30th.json",
       "imports/2026-11-30/porsche-911-997.json",
       "imports/2026-11-30/porsche-boxster-986.json",
       "imports/2026-11-30/porsche-boxster-987.json",
+      "imports/2026-11-30/renault-clio-2-rs.json",
       "imports/2026-11-30/renault-twingo-1.json"
     ]
   },
@@ -2833,6 +2836,75 @@
           "mot exclu « 206 cc »": 1
         },
         "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 14,
+        "min": 5000,
+        "p25": 7373,
+        "median": 10995,
+        "p75": 13618,
+        "max": 15500,
+        "avgKm": 146000,
+        "medianKm": 128000,
+        "refKm": 150000,
+        "refPrice": 10380,
+        "eurPer10kKm": 410,
+        "newListings": 8,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 55,
+        "priceDrops": [
+          {
+            "id": "3279820686",
+            "title": "Peugeot 206 RC",
+            "url": "https://www.leboncoin.fr/ad/voitures/3279820686",
+            "from": 6500,
+            "to": 6400,
+            "totalDropPct": 1.5
+          },
+          {
+            "id": "3234323904",
+            "title": "Peugeot 206 rc 2.0 i 180",
+            "url": "https://www.leboncoin.fr/ad/voitures/3234323904",
+            "from": 9990,
+            "to": 9490,
+            "totalDropPct": 5
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3319899964",
+            "title": "206 rc cabriolet",
+            "url": "https://www.leboncoin.fr/ad/voitures/3319899964",
+            "price": 5000,
+            "km": 126778,
+            "year": 2006,
+            "city": "Kingersheim",
+            "expected": 11340,
+            "discountPct": 56
+          },
+          {
+            "id": "3308067030",
+            "title": "PEUGEOT 206 RC - 2.0 177 - Deuxième main - Suivi d\\'entretien",
+            "url": "https://www.leboncoin.fr/ad/voitures/3308067030",
+            "price": 8490,
+            "km": 147000,
+            "year": 2003,
+            "city": "Grandvilliers",
+            "expected": 10500,
+            "discountPct": 19
+          }
+        ],
+        "proShare": 0.29,
+        "rejected": 6,
+        "rejectedReasons": {
+          "mot obligatoire absent": 4,
+          "mot exclu « 1.6 »": 1,
+          "mot exclu « 206 cc »": 1
+        },
+        "truncated": true
       }
     ],
     "renault-clio-2-rs": [
@@ -3282,6 +3354,100 @@
           "variante non reconnue": 3,
           "mot exclu « clio 3 »": 1,
           "mot exclu « v6 »": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 15,
+        "min": 6990,
+        "p25": 9140,
+        "median": 12900,
+        "p75": 13545,
+        "max": 19000,
+        "avgKm": 152000,
+        "medianKm": 160000,
+        "refKm": 160000,
+        "refPrice": 11520,
+        "eurPer10kKm": 310,
+        "newListings": 10,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 57,
+        "priceDrops": [
+          {
+            "id": "3275029879",
+            "title": "Renault Clio RS",
+            "url": "https://www.leboncoin.fr/ad/voitures/3275029879",
+            "from": 10500,
+            "to": 9300,
+            "totalDropPct": 11.4
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3309067630",
+            "title": "RENAULT CLIO RS - 2.0i 16V - Renault Sport Limited - PHASE 1",
+            "url": "https://www.leboncoin.fr/ad/voitures/3309067630",
+            "price": 6990,
+            "km": 170000,
+            "year": 2001,
+            "city": "Rixheim",
+            "expected": 11210,
+            "discountPct": 38
+          },
+          {
+            "id": "3320108181",
+            "title": "Clio 2 RS",
+            "url": "https://www.leboncoin.fr/ad/voitures/3320108181",
+            "price": 7000,
+            "km": 206000,
+            "year": 2003,
+            "city": "Guingamp",
+            "expected": 10170,
+            "discountPct": 31
+          },
+          {
+            "id": "3296239844",
+            "title": "Renault Clio 2.0 170 RS - CLIMATISATION - RADIO - SIEGES SPORT - MANUELLE - GARANTIE 12 MOIS",
+            "url": "https://www.leboncoin.fr/ad/voitures/3296239844",
+            "price": 7990,
+            "km": 200000,
+            "year": 2004,
+            "city": "Brignais",
+            "expected": 10280,
+            "discountPct": 22
+          },
+          {
+            "id": "3275029879",
+            "title": "Renault Clio RS",
+            "url": "https://www.leboncoin.fr/ad/voitures/3275029879",
+            "price": 9300,
+            "km": 168500,
+            "year": 2000,
+            "city": "Giberville",
+            "expected": 11260,
+            "discountPct": 17
+          },
+          {
+            "id": "3245018469",
+            "title": "RENAULT CLIO 2.0i 16V RS",
+            "url": "https://www.leboncoin.fr/ad/voitures/3245018469",
+            "price": 8980,
+            "km": 190237,
+            "year": 2000,
+            "city": "Montauban",
+            "expected": 10580,
+            "discountPct": 15
+          }
+        ],
+        "proShare": 0.53,
+        "rejected": 5,
+        "rejectedReasons": {
+          "mot exclu « v6 »": 2,
+          "mot exclu « clio iii »": 2,
+          "mot exclu « clio 3 »": 1
         },
         "truncated": true
       }
