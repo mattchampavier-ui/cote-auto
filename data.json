@@ -8,17 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "alfa-156-v6",
-          "mazda-mx5-na"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "peugeot-205-gti",
           "honda-s2000",
           "renault-megane-r26"
@@ -309,6 +298,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "renault-megane-r26"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -373,6 +372,7 @@
       "imports/2026-11-30/porsche-boxster-986.json",
       "imports/2026-11-30/porsche-boxster-987.json",
       "imports/2026-11-30/renault-clio-2-rs.json",
+      "imports/2026-11-30/renault-megane-r26.json",
       "imports/2026-11-30/renault-twingo-1.json",
       "imports/2026-11-30/vw-golf-4-gti-25.json"
     ]
@@ -7298,6 +7298,78 @@
         "rejected": 1,
         "rejectedReasons": {
           "variante non reconnue": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 18,
+        "min": 11500,
+        "p25": 16375,
+        "median": 20500,
+        "p75": 24368,
+        "max": 29990,
+        "avgKm": 124000,
+        "medianKm": 114000,
+        "refKm": 100000.00000000001,
+        "refPrice": 22200,
+        "eurPer10kKm": 700,
+        "newListings": 2,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 64,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3293481955",
+            "title": "Mégane 2 RS r26 f1 team",
+            "url": "https://www.leboncoin.fr/ad/voitures/3293481955",
+            "price": 16000,
+            "km": 101000,
+            "year": 2007,
+            "city": "La Ferté-sous-Jouarre",
+            "expected": 22130,
+            "discountPct": 28
+          },
+          {
+            "id": "3152592919",
+            "title": "Renault megane rs 2.0t 16v 230 f1 team r26 numerotee 41mkm",
+            "url": "https://www.leboncoin.fr/ad/voitures/3152592919",
+            "price": 18900,
+            "km": 41461,
+            "year": 2007,
+            "city": "Sorgues",
+            "expected": 25550,
+            "discountPct": 26
+          },
+          {
+            "id": "3319146000",
+            "title": "Megane rs f1 team r26",
+            "url": "https://www.leboncoin.fr/ad/voitures/3319146000",
+            "price": 11500,
+            "km": 207000,
+            "year": 2007,
+            "city": "Roche-la-Molière",
+            "expected": 14740,
+            "discountPct": 22
+          },
+          {
+            "id": "3308084398",
+            "title": "Mégane RS r26",
+            "url": "https://www.leboncoin.fr/ad/voitures/3308084398",
+            "price": 21000,
+            "km": 56000,
+            "year": 2007,
+            "city": "Charleville-Mézières",
+            "expected": 25270,
+            "discountPct": 17
+          }
+        ],
+        "proShare": 0.44,
+        "rejected": 2,
+        "rejectedReasons": {
+          "variante non reconnue": 2
         },
         "truncated": true
       }
