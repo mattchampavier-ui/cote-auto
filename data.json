@@ -8,17 +8,6 @@
         "date": "2026-11-02",
         "source": "chrome",
         "ok": [
-          "bmw-z3-19-20",
-          "vw-golf-4-gti-25"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
           "alfa-156-v6",
           "mazda-mx5-na"
         ],
@@ -310,6 +299,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "honda-s2000"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -364,6 +363,7 @@
       "imports/2026-11-30/alfa-156-v6.json",
       "imports/2026-11-30/bmw-z3-19-20.json",
       "imports/2026-11-30/citroen-saxo-vts.json",
+      "imports/2026-11-30/honda-s2000.json",
       "imports/2026-11-30/mazda-mx5-na.json",
       "imports/2026-11-30/peugeot-205-gti.json",
       "imports/2026-11-30/peugeot-206-rc.json",
@@ -6793,6 +6793,104 @@
           }
         ],
         "proShare": 0.15,
+        "rejected": 0,
+        "rejectedReasons": {},
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 20,
+        "min": 9490,
+        "p25": 12988,
+        "median": 26990,
+        "p75": 36340,
+        "max": 55900,
+        "avgKm": 104000,
+        "medianKm": 103000,
+        "refKm": 140000,
+        "refPrice": 21940,
+        "eurPer10kKm": 1670,
+        "newListings": 9,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 66,
+        "priceDrops": [
+          {
+            "id": "3278433705",
+            "title": "NISSAN 350Z Roadster 3.5 V6 - 280 - Jantes RAYS - Origine FR - Suivi Complet",
+            "url": "https://www.leboncoin.fr/ad/voitures/3278433705",
+            "from": 20499,
+            "to": 19999,
+            "totalDropPct": 2.4
+          },
+          {
+            "id": "3237454171",
+            "title": "Mazda Mx5 ROADSTER 1.8 MZR 125 ELEGANCE",
+            "url": "https://www.leboncoin.fr/ad/voitures/3237454171",
+            "from": 12990,
+            "to": 11990,
+            "totalDropPct": 7.7
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3296454630",
+            "title": "Mazda MX-5 1.8 126 ch BVM5 Elégance Pack Clim 1.8",
+            "url": "https://www.leboncoin.fr/ad/voitures/3296454630",
+            "price": 9490,
+            "km": 92000,
+            "year": 2008,
+            "city": "Vétraz-Monthoux",
+            "expected": 29940,
+            "discountPct": 68
+          },
+          {
+            "id": "3268109545",
+            "title": "MAZDA MX-5 1.8 MZR 126ch ÉLÉGANCE CUIR 2009 - 75 000 km -Sièges chauffants - Bluetooth - Climatisation",
+            "url": "https://www.leboncoin.fr/ad/voitures/3268109545",
+            "price": 12980,
+            "km": 75000,
+            "year": 2009,
+            "city": "Reims",
+            "expected": 32770,
+            "discountPct": 60
+          },
+          {
+            "id": "3237454171",
+            "title": "Mazda Mx5 ROADSTER 1.8 MZR 125 ELEGANCE",
+            "url": "https://www.leboncoin.fr/ad/voitures/3237454171",
+            "price": 11990,
+            "km": 101000,
+            "year": 2006,
+            "city": "Creuzier-le-Vieux",
+            "expected": 28440,
+            "discountPct": 58
+          },
+          {
+            "id": "3279404530",
+            "title": "BMW Z4 Roadster 2.2i E85 ( Garantie 12 mois )",
+            "url": "https://www.leboncoin.fr/ad/voitures/3279404530",
+            "price": 12990,
+            "km": 120742,
+            "year": 2005,
+            "city": "Toulouse",
+            "expected": 25150,
+            "discountPct": 48
+          },
+          {
+            "id": "3306411108",
+            "title": "SMART Roadster 0.7 101ch Brabus - 2006 - 146 000 km - Boîte auto",
+            "url": "https://www.leboncoin.fr/ad/voitures/3306411108",
+            "price": 12490,
+            "km": 146000,
+            "year": 2006,
+            "city": "Bourgoin-Jallieu",
+            "expected": 20940,
+            "discountPct": 40
+          }
+        ],
+        "proShare": 0.9,
         "rejected": 0,
         "rejectedReasons": {},
         "truncated": true

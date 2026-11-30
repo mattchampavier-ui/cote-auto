@@ -42533,16 +42533,20 @@
         "others": {}
       },
       "km": 101000,
-      "price": 12990,
+      "price": 11990,
       "firstPrice": 12990,
       "priceHistory": [
         {
           "date": "2026-10-01",
           "price": 12990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 11990
         }
       ],
       "firstSeen": "2026-07-22",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null,
       "description": "Mazda Mx5 ROADSTER 1.8 MZR 125 ELEGANCE, roadster, gris, 8 cv, 2 portes, première mise en circulation le 16/06/2006.\n\n2 places\n\n\r\r\n\n🚚 Livraison du véhicule en France possible (uniquement sur devis) \n\n📅 Nos véhicules sont visibles uniquement sur RDV pendant nos heures d'ouvertures au sein de notre agence CAR AND BIKE \n\n✅ Reprise de votre ancien véhicule possible (sous conditions) | Garantie mécanique (extensions 3 à 48 mois) | Financement possible \n\n🟣🔵 CAR & BIKE Vichy\nRue du Sergent Bourdeaux, 03300 Creuzier-le-Vieux\n\n📌 Prix affiché hors frais de mise à disposition et de carte grise (montant sur demande par téléphone).\n\n📞 Privilégiez les appels téléphoniques pour nous contacter plutôt que la messagerie LE BON COIN.\n\n🕒 Nos Horaires\nMardi au Samedi : 9h30 – 18h00\n \n *Des erreurs peuvent être présentes dans nos descriptifs (annonce non contractuelle). Merci de nous contacter pour plus de renseignements.\n \n *La garantie légale de conformité ne s'applique pas dans une vente entre particulier.\n\nVéhicule dans la même catégorie : BMW Z3, BMW Z4, Mercedes SLK, Audi TT, Porsche Boxster, Toyota GT86, Subaru BRZ, Fiat 124 Spider, Peugeot RCZ, Nissan 350Z, Opel GT, Mini Roadster, Honda S"
     },
@@ -42757,7 +42761,7 @@
         }
       ],
       "firstSeen": "2026-08-10",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null,
       "description": "Porsche Boxster 2.7 240, roadster, gris, 16 cv, 2 portes, première mise en circulation le 12/04/2005.\n\n2 places\n\n\r\r\n\n🚚 Livraison du véhicule en France possible (uniquement sur devis) \n\n📅 Nos véhicules sont visibles uniquement sur RDV pendant nos heures d'ouvertures au sein de notre agence CAR AND BIKE \n\n✅ Reprise de votre ancien véhicule possible (sous conditions) | Garantie mécanique (extensions 3 à 48 mois) | Financement possible \n\n🟣🔵 CAR & BIKE Vichy\nRue du Sergent Bourdeaux, 03300 Creuzier-le-Vieux\n\n📌 Prix affiché hors frais de mise à disposition et de carte grise (montant sur demande par téléphone).\n\n📞 Privilégiez les appels téléphoniques pour nous contacter plutôt que la messagerie LE BON COIN.\n\n🕒 Nos Horaires\nMardi au Samedi : 9h30 – 18h00\n \n \n *Des erreurs peuvent être présentes dans nos descriptifs (annonce non contractuelle). Merci de nous contacter pour plus de renseignements.\n \n *La garantie légale de conformité ne s'applique pas dans une vente entre particulier.\n\nVéhicule dans la même catégorie : Porsche Boxster S 987 987.1 986 Boxter, Porsche Cayman, BMW Z4, Mercedes SLK, Audi TT, Mazda MX-5, Honda S2000, Nissan 350Z, Toyota MR2, Toyota GT86, Subaru BRZ, Porsch"
     },
@@ -43161,6 +43165,40 @@
       "gone": null,
       "description": "Vends Honda S2000 de 2000 avec 214 000 kms.\nLe contrôle technique a été passé le 25/06/2026 avec quelques défauts mineurs.\nJ’ai le véhicule en ma possession depuis 2018 et je m’en sépare pour un changement de projet.\nLe véhicule possède une ligne inox sur mesure après catalyseur, une admission injen, radiateur alu, des combines filetés ainsi que quelques autres pièces.\nLa climatisation a été supprimé ainsi que le système de pompe à air secondaire. \nJ’ai toujours entretenu le véhicule avec des fluides et filtres oem Honda et toujours rouler au sp98. \nN’hésitez pas à me contacter pour plus de photos ou d’informations. \nPas d’échanges.\nJ’étudie toutes propositions."
     },
+    "3266558382": {
+      "title": "BMW Z3 M Roadster 3.2 S54 – Boîte manuelle – 36 700 km",
+      "url": "https://www.leboncoin.fr/ad/voitures/3266558382",
+      "city": "Saint-Quentin",
+      "year": 2002,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "02100",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 36723,
+      "price": 55900,
+      "firstPrice": 55900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 55900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3268109545": {
       "title": "MAZDA MX-5 1.8 MZR 126ch ÉLÉGANCE CUIR 2009 - 75 000 km -Sièges chauffants - Bluetooth - Climatisation",
       "url": "https://www.leboncoin.fr/ad/voitures/3268109545",
@@ -43196,7 +43234,7 @@
         }
       ],
       "firstSeen": "2026-09-12",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3268164763": {
@@ -43437,7 +43475,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3274290118",
       "city": "Les Alluets-le-Roi",
       "year": 2000,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-09-21",
       "details": {
         "fuel": "Essence",
@@ -43463,7 +43501,7 @@
         }
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null,
       "description": "L'Automobile Performance Paris,  \n\nVous présente cette exceptionnelle Honda S2000 du 10/05/2000 comptabilisant seulement 20 200 km. \n\n* Rare origine France, jamais accidenté. \n\n* Un des modèles les moins kilométrés d'Europe. \n\n* Version AP1. Plus radicale, plus rageur, plus ferme et moins d'aide à la conduite que les AP2. \n\n* Entretiens : \n5 485 km - Japauto\n9 309 km - Japauto\n11 709 km - Japauto\n13 405 km - Japauto\n16 610 km - Japauto\nVidange faite hors facture il y a moins d'un an. \nPossibilité de refaire une vidange à la demande du client pour la vente. \nConsommables en très bon état. \nContrôle technique vierge, refait pour la vente. \n\n* Photos des soubassements disponible. \nVidéos de la voiture disponible. \n\nVisible uniquement sur RDV du Lundi au vendredi de 10h00 à 19h00.  \n\nNATHAN  \n\nL'Automobile Performance Paris  \n\n78580 LES ALLUETS LE ROI  \n\nPour les personnes éloignées, nous pouvons prendre rendez-vous en appel Visio.  \n\nLivraison possible sur toute la France en supplément.  \n\n* Des erreurs pouvant se glisser dans nos annonces n'hésitez pas à nous contacter \n* Frais de courtage à prévoir \n* Service carte grise \n* Véhicule en dépôt vente"
     },
@@ -43777,16 +43815,20 @@
         "others": {}
       },
       "km": 104000,
-      "price": 20499,
+      "price": 19999,
       "firstPrice": 20499,
       "priceHistory": [
         {
           "date": "2026-10-21",
           "price": 20499
+        },
+        {
+          "date": "2026-11-30",
+          "price": 19999
         }
       ],
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278592014": {
@@ -43947,12 +43989,46 @@
       "lastSeen": "2026-10-01",
       "gone": null
     },
+    "3279152934": {
+      "title": "Mitsubishi lancer évolution 9 kit apr",
+      "url": "https://www.leboncoin.fr/ad/voitures/3279152934",
+      "city": "Nogent",
+      "year": 2006,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "52800",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 136000,
+      "price": 46900,
+      "firstPrice": 46900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 46900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3279404530": {
       "title": "BMW Z4 Roadster 2.2i E85 ( Garantie 12 mois )",
       "url": "https://www.leboncoin.fr/ad/voitures/3279404530",
       "city": "Toulouse",
       "year": 2005,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-09-15",
       "details": {
         "fuel": "Essence",
@@ -43978,7 +44054,7 @@
         }
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3279404806": {
@@ -44090,7 +44166,7 @@
         }
       ],
       "firstSeen": "2026-08-07",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3280188594": {
@@ -44823,11 +44899,11 @@
       "gone": null
     },
     "3296454630": {
-      "title": "Mazda MX-5 Elégance Pack Clim 1.8 i Roadster 126cv /",
+      "title": "Mazda MX-5 1.8 126 ch BVM5 Elégance Pack Clim 1.8",
       "url": "https://www.leboncoin.fr/ad/voitures/3296454630",
       "city": "Vétraz-Monthoux",
       "year": 2008,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -44853,7 +44929,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3298051749": {
@@ -44958,12 +45034,46 @@
       "lastSeen": "2026-11-02",
       "gone": null
     },
+    "3303433690": {
+      "title": "Porsche Cayman S - 987 - Origne France - Suivi Porsche - BOITE MECA",
+      "url": "https://www.leboncoin.fr/ad/voitures/3303433690",
+      "city": "La Roche-Blanche",
+      "year": 2007,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "63670",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 100809,
+      "price": 30990,
+      "firstPrice": 30990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 30990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3305964957": {
       "title": "Porsche Boxster 2.7i / BVM /Entretiens Porsche et spécialistes Noir Basalte Intérieur beige sable",
       "url": "https://www.leboncoin.fr/ad/voitures/3305964957",
       "city": "Carquefou",
       "year": 2006,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -44989,7 +45099,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3306411108": {
@@ -44997,7 +45107,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3306411108",
       "city": "Bourgoin-Jallieu",
       "year": 2006,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -45023,7 +45133,41 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3310601512": {
+      "title": "Porsche boxster 2.7 - 245 - bva",
+      "url": "https://www.leboncoin.fr/ad/voitures/3310601512",
+      "city": "Saint-Alban-Leysse",
+      "year": 2008,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "73230",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 94000,
+      "price": 27490,
+      "firstPrice": 27490,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 27490
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3310862494": {
@@ -45065,7 +45209,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3313469051",
       "city": "Caissargues",
       "year": 2006,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -45091,7 +45235,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3314091058": {
@@ -45194,6 +45338,176 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3318634942": {
+      "title": "Bmw Z4 3.0 i / capote neuve",
+      "url": "https://www.leboncoin.fr/ad/voitures/3318634942",
+      "city": "Petite-Forêt",
+      "year": 2004,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "59494",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 159000,
+      "price": 12490,
+      "firstPrice": 12490,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 12490
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3318801433": {
+      "title": "Honda S2000 2003",
+      "url": "https://www.leboncoin.fr/ad/voitures/3318801433",
+      "city": "Prévessin-Moëns",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "01280",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 258000,
+      "price": 15500,
+      "firstPrice": 15500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 15500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319164582": {
+      "title": "HONDA S2000 2.0 i-VTEC COUPE . PHASE 2",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319164582",
+      "city": "Bretignolles-sur-Mer",
+      "year": 2007,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "85470",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 105000,
+      "price": 35790,
+      "firstPrice": 35790,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 35790
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319510454": {
+      "title": "Opel Speedster Turbo VXR220 – 320 ch",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319510454",
+      "city": "Saint-Alban-Leysse",
+      "year": 2004,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "73230",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 15500,
+      "price": 52990,
+      "firstPrice": 52990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 52990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319944764": {
+      "title": "PORSCHE BOXSTER 3.2i TYPE 987 CABRIOLET S, origine France, entretien complet",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319944764",
+      "city": "Le Mans",
+      "year": 2006,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "72100",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 117000,
+      "price": 27490,
+      "firstPrice": 27490,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 27490
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },
