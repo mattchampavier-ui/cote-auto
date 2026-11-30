@@ -5150,6 +5150,40 @@
       "lastSeen": "2026-10-15",
       "gone": null
     },
+    "3223081189": {
+      "title": "PORSCHE 911 CARRERA S COUPE 997 3.8i Tiptronic - SUIVI D'ENTRETIEN PORSCHE - TOIT OUVRANT - RADAR AV et AR",
+      "url": "https://www.leboncoin.fr/ad/voitures/3223081189",
+      "city": "Cormeilles-en-Parisis",
+      "year": 2004,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "95240",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 127500,
+      "price": 46490,
+      "firstPrice": 46490,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 46490
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3223596749": {
       "title": "Porsche 911 997.1 Carrera S coupe BVM 3.8 355ch",
       "url": "https://www.leboncoin.fr/ad/voitures/3223596749",
@@ -5983,7 +6017,7 @@
       "description": "Porsche 911 997 Carrera S 3.8 355ch BVM / Pack Sport Chrono Entretien complet Porsche coupé, noir, 26 cv, 2 portes, couleur intérieure : noir, première mise en circulation le 15/09/2005.\n\nPORSCHE 911 TYPE 997 CARRERA S 3.8 355 CH – BVM – 100000 KM\n\nSelectdrive vous propose cette superbe Porsche 911 Type 997 Carrera S Coupé, équipée du moteur 3.8 litres développant 355 chevaux et associée à une boîte de vitesses manuelle.\n\nMise en circulation en septembre 2005, cette 911 affiche 100000 km. Elle bénéficie d'un suivi sérieux en Centre Porsche et dispose de son carnet d'entretien ainsi que d'un classeur regroupant l'historique du véhicule.\n\nENTRETIEN\n\nUn important entretien a été réalisé en juillet 2026 au Centre Porsche d'Anglet, comprenant notamment :\n\n* Vidange moteur et boîte de vitesses\n* Remplacement des filtres à huile et à pollen\n* Remplacement de la courroie d'accessoires et des galets\n* Remplacement des 6 bougies\n* Remplacement des deux amortisseurs et coupelles arrière\n* Recharge et nettoyage de la climatisation\n\nEn août 2024, une révision a également été réalisée au Centre Porsche d'Anglet avec, en complément de l'entretien courant, le remplacement du câble d'alimentation d"
     },
     "3258299180": {
-      "title": "Porsche 911 Carrera S Cab (997.2) 3.8 385ch PDK – Gris Argent GT – Suivi Porsche exclusif",
+      "title": "Porsche 911 Carrera S Cabriolet (997.2) PDK – Sport Chrono Plus – PSE – Suivi Porsche – Argent GT",
       "url": "https://www.leboncoin.fr/ad/voitures/3258299180",
       "city": "La Ciotat",
       "year": 2010,
@@ -5993,43 +6027,32 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Automatique",
-        "powerDin": "385 Ch",
-        "powerFiscal": "28 Cv",
-        "color": "Gris",
-        "seats": "4",
-        "vehicleType": "Cabriolet",
-        "version": "911 Cabriolet Carrera S PDK",
-        "finition": "Carrera S",
-        "issuance": "04/2010",
-        "maintenance": "Carnet d'entretien disponible",
         "zipcode": "13600",
-        "department": "Bouches-du-Rhône",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "images": 20,
+        "department": null,
+        "region": null,
+        "images": null,
         "favorites": null,
-        "boosted": true,
-        "urgent": false,
-        "hasPhone": true,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
-        "others": {
-          "Dommages": "Non endommagé",
-          "VO récent": "false",
-          "custom_ref": "486922",
-          "Importé": "true",
-          "spare_parts_availability": "Non renseignée"
-        }
+        "others": {}
       },
       "km": 99753,
-      "price": 69990,
+      "price": 67990,
       "firstPrice": 69990,
       "priceHistory": [
         {
           "date": "2026-10-15",
           "price": 69990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 67990
         }
       ],
       "firstSeen": "2026-08-28",
-      "lastSeen": "2026-10-15",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3260282735": {
@@ -6716,34 +6739,66 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Automatique",
-        "powerDin": "355",
-        "powerFiscal": "26",
-        "color": "Noir",
-        "doors": "2",
-        "seats": "4",
-        "vehicleType": "Coupe",
-        "critair": "3",
         "zipcode": "95540",
-        "department": "Val-d'Oise",
-        "region": "Ile-de-France",
+        "department": null,
+        "region": null,
         "images": null,
         "favorites": null,
-        "boosted": true,
-        "hasPhone": true,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
         "others": {}
       },
       "km": 82000,
-      "price": 53990,
+      "price": 47990,
       "firstPrice": 53990,
       "priceHistory": [
         {
           "date": "2026-10-01",
           "price": 53990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 47990
         }
       ],
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-10-01",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3275333090": {
+      "title": "PORSCHE 911 997 CARRERA 4S 997 PDK 355Ch JA19\" Cuir Clim Auto Garantie 12 mois",
+      "url": "https://www.leboncoin.fr/ad/voitures/3275333090",
+      "city": "Saint-Pierre-en-Faucigny",
+      "year": 2006,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "74800",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 181000,
+      "price": 45980,
+      "firstPrice": 45980,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 45980
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3277227146": {
@@ -6878,6 +6933,40 @@
       "lastSeen": "2026-11-02",
       "gone": null
     },
+    "3278214734": {
+      "title": "PORSCHE 911 997 Carrera S 355ch - SUIVI - TO - ECHAPP SPORT - PASM",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278214734",
+      "city": "Bourgoin-Jallieu",
+      "year": 2006,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "38300",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 170000,
+      "price": 49890,
+      "firstPrice": 49890,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 49890
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3278252419": {
       "title": "PORSCHE 911 3.8I I 997 Carrera 4S BVM I Bose I Toit ouvrant I Chrono I Garantie",
       "url": "https://www.leboncoin.fr/ad/voitures/3278252419",
@@ -6909,7 +6998,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278252807": {
@@ -6917,7 +7006,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3278252807",
       "city": "Le Petit-Quevilly",
       "year": 2007,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -6943,7 +7032,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278301542": {
@@ -7163,6 +7252,40 @@
       "lastSeen": "2026-10-15",
       "gone": null
     },
+    "3278387335": {
+      "title": "PORSCHE 911 Cabriolet 3.8i PDK 997 II Carrera 4S",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278387335",
+      "city": "Coignières",
+      "year": 2010,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "78310",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 88000,
+      "price": 78490,
+      "firstPrice": 78490,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 78490
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3278388453": {
       "title": "PORSCHE 911 3.8i - BV PDK TYPE 997 II Carrera S - Suivi Porsche - Pack Chrono - ech Sport",
       "url": "https://www.leboncoin.fr/ad/voitures/3278388453",
@@ -7340,6 +7463,40 @@
       ],
       "firstSeen": "2026-09-18",
       "lastSeen": "2026-10-15",
+      "gone": null
+    },
+    "3278588198": {
+      "title": "PORSCHE 911 Cabriolet 3.6i - BVA Tiptronic TYPE 997 CABRIOLET Carrera 4",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278588198",
+      "city": "Fleurieux-sur-l'Arbresle",
+      "year": 2007,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "69210",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 106129,
+      "price": 51990,
+      "firstPrice": 51990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 51990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3278787277": {
@@ -7811,7 +7968,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3283563885": {
@@ -8212,6 +8369,40 @@
       "lastSeen": "2026-10-21",
       "gone": null
     },
+    "3293247421": {
+      "title": "PORSCHE 911 (997) 3.8i 355 ch Carrera S - SUIVI PORSCHE - BOITE MANUELLE",
+      "url": "https://www.leboncoin.fr/ad/voitures/3293247421",
+      "city": "Digne-les-Bains",
+      "year": 2007,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "04000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 112150,
+      "price": 54990,
+      "firstPrice": 54990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 54990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3293537664": {
       "title": "Porsche 911 Carrera S (997) 355ch manuelle, cuir, toit ouvrant",
       "url": "https://www.leboncoin.fr/ad/voitures/3293537664",
@@ -8280,6 +8471,40 @@
       "lastSeen": "2026-11-23",
       "gone": null
     },
+    "3295985075": {
+      "title": "Porsche 911 COUPE 997 3.8 385 CARRERA S PDK BVA",
+      "url": "https://www.leboncoin.fr/ad/voitures/3295985075",
+      "city": "Chazay-d'Azergues",
+      "year": 2008,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "69380",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 88245,
+      "price": 55900,
+      "firstPrice": 55900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 55900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
     "3297252461": {
       "title": "PORSCHE 911 3.8i - BV PDK TYPE 997 II 2009 COUPE Carrera S",
       "url": "https://www.leboncoin.fr/ad/voitures/3297252461",
@@ -8312,6 +8537,74 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3297742375": {
+      "title": "PORSCHE 911(997) Carrera S / SILENCIEUX SCART / AILERON CARBONE / ADMISSION CARBONE EVOX / CAR PLAY",
+      "url": "https://www.leboncoin.fr/ad/voitures/3297742375",
+      "city": "Aix-en-Provence",
+      "year": 2005,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "13100",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 133830,
+      "price": 48990,
+      "firstPrice": 48990,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 48990
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3299216633": {
+      "title": "PORSCHE 911 997.2 CARRERA S PDK 385Ch Garantie 12 mois",
+      "url": "https://www.leboncoin.fr/ad/voitures/3299216633",
+      "city": "Vienne",
+      "year": 2010,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "38200",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 99990,
+      "price": 64980,
+      "firstPrice": 64980,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 64980
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     },
     "3300757973": {
@@ -8387,7 +8680,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3310999543",
       "city": "Montreuil",
       "year": 2006,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -8413,7 +8706,109 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3311507357": {
+      "title": "Porsche 911 997 997.2 Carrera S Cabriolet 385 cv PDK 2009",
+      "url": "https://www.leboncoin.fr/ad/voitures/3311507357",
+      "city": "Drusenheim",
+      "year": 2009,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "67410",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 98000,
+      "price": 69900,
+      "firstPrice": 69900,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 69900
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3319881235": {
+      "title": "Porsche 997 carrera 4S cabriolet",
+      "url": "https://www.leboncoin.fr/ad/voitures/3319881235",
+      "city": "Plappeville",
+      "year": 2007,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "57050",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 130000,
+      "price": 58500,
+      "firstPrice": 58500,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 58500
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3320434026": {
+      "title": "Porsche 911 (997) Carrera 4S Cabriolet 3.8 355 ch Tiptronic S, 35 000 km",
+      "url": "https://www.leboncoin.fr/ad/voitures/3320434026",
+      "city": "La Chapelle-Saint-Luc",
+      "year": 2008,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "10600",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 35000,
+      "price": 76000,
+      "firstPrice": 76000,
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "price": 76000
+        }
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "gone": null
     }
   },

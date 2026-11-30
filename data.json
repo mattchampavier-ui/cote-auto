@@ -25,15 +25,6 @@
       {
         "date": "2026-10-21",
         "source": "chrome",
-        "ok": [],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0,
-        "budgetReached": true
-      },
-      {
-        "date": "2026-10-21",
-        "source": "chrome",
         "ok": [
           "peugeot-208-gti-30th",
           "porsche-911-997",
@@ -322,6 +313,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "ok": [
+          "porsche-911-997"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -373,7 +374,8 @@
       "imports/2026-11-23/renault-megane-r26.json",
       "imports/2026-11-23/renault-twingo-1.json",
       "imports/2026-11-23/vw-golf-4-gti-25.json",
-      "imports/2026-11-30/peugeot-208-gti-30th.json"
+      "imports/2026-11-30/peugeot-208-gti-30th.json",
+      "imports/2026-11-30/porsche-911-997.json"
     ]
   },
   "snapshots": {
@@ -1017,6 +1019,63 @@
         "proShare": 0.15,
         "rejected": 0,
         "rejectedReasons": {},
+        "truncated": true
+      },
+      {
+        "date": "2026-11-30",
+        "source": "chrome",
+        "count": 18,
+        "min": 45980,
+        "p25": 49915,
+        "median": 54940,
+        "p75": 63360,
+        "max": 78490,
+        "avgKm": 112000,
+        "medianKm": 104000,
+        "refKm": 100000,
+        "refPrice": 59280,
+        "eurPer10kKm": 1800,
+        "newListings": 12,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 63,
+        "priceDrops": [
+          {
+            "id": "3274821732",
+            "title": "Porsche 911 IV (997) Carrera S TipTronic",
+            "url": "https://www.leboncoin.fr/ad/voitures/3274821732",
+            "from": 53990,
+            "to": 47990,
+            "totalDropPct": 11.1
+          },
+          {
+            "id": "3258299180",
+            "title": "Porsche 911 Carrera S Cabriolet (997.2) PDK – Sport Chrono Plus – PSE – Suivi Porsche – Argent GT",
+            "url": "https://www.leboncoin.fr/ad/voitures/3258299180",
+            "from": 69990,
+            "to": 67990,
+            "totalDropPct": 2.9
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3274821732",
+            "title": "Porsche 911 IV (997) Carrera S TipTronic",
+            "url": "https://www.leboncoin.fr/ad/voitures/3274821732",
+            "price": 47990,
+            "km": 82000,
+            "year": 2005,
+            "city": "Méry-sur-Oise",
+            "expected": 62520,
+            "discountPct": 23
+          }
+        ],
+        "proShare": 0.89,
+        "rejected": 2,
+        "rejectedReasons": {
+          "mot exclu « gt3 »": 1,
+          "mot obligatoire absent": 1
+        },
         "truncated": true
       }
     ],
