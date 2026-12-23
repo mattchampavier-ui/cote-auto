@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "citroen-saxo-vts"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "peugeot-306-s16"
         ],
         "empty": [],
@@ -311,6 +301,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "peugeot-205-gti"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -383,6 +383,7 @@
       "imports/2026-12-23/citroen-saxo-vts.json",
       "imports/2026-12-23/honda-s2000.json",
       "imports/2026-12-23/mazda-mx5-na.json",
+      "imports/2026-12-23/peugeot-205-gti.json",
       "imports/2026-12-23/peugeot-206-rc.json",
       "imports/2026-12-23/peugeot-208-gti-30th.json",
       "imports/2026-12-23/peugeot-306-s16.json",
@@ -7090,6 +7091,90 @@
         "rejectedReasons": {
           "mot obligatoire absent": 5,
           "mot exclu « replique »": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 12,
+        "min": 3800,
+        "p25": 9393,
+        "median": 16495,
+        "p75": 20113,
+        "max": 23900,
+        "avgKm": 198000,
+        "medianKm": 184000,
+        "refKm": 190000.00000000003,
+        "refPrice": 15170,
+        "eurPer10kKm": 340,
+        "newListings": 11,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 77,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3333336416",
+            "title": "Peugeot 205 gti 1.6",
+            "url": "https://www.leboncoin.fr/ad/voitures/3333336416",
+            "price": 3800,
+            "km": 157188,
+            "year": 1986,
+            "city": "Wilwisheim",
+            "expected": 16280,
+            "discountPct": 77
+          },
+          {
+            "id": "3333831194",
+            "title": "205 gti 1.6 105CV",
+            "url": "https://www.leboncoin.fr/ad/voitures/3333831194",
+            "price": 8000,
+            "km": 218000,
+            "year": 1985,
+            "city": "Jussey",
+            "expected": 14230,
+            "discountPct": 44
+          },
+          {
+            "id": "3334154930",
+            "title": "Vds 205 GTI 1.9 vert Sorento",
+            "url": "https://www.leboncoin.fr/ad/voitures/3334154930",
+            "price": 8200,
+            "km": 345265,
+            "year": 1991,
+            "city": "Sarreguemines",
+            "expected": 13840,
+            "discountPct": 41
+          },
+          {
+            "id": "3333982186",
+            "title": "205 gti 1,6",
+            "url": "https://www.leboncoin.fr/ad/voitures/3333982186",
+            "price": 9790,
+            "km": 175000,
+            "year": 1986,
+            "city": "Toulouse",
+            "expected": 15680,
+            "discountPct": 38
+          },
+          {
+            "id": "3327043820",
+            "title": "PEUGEOT 205 GTi 1.9 1.9 l - 130 ch GTi",
+            "url": "https://www.leboncoin.fr/ad/voitures/3327043820",
+            "price": 9990,
+            "km": 196000,
+            "year": 1984,
+            "city": "Puget-sur-Argens",
+            "expected": 14970,
+            "discountPct": 33
+          }
+        ],
+        "proShare": 0.42,
+        "rejected": 8,
+        "rejectedReasons": {
+          "mot obligatoire absent": 5,
+          "mot exclu « cti »": 3
         },
         "truncated": true
       }
