@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "renault-twingo-1"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "peugeot-206-rc"
         ],
         "empty": [],
@@ -307,6 +297,18 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "citroen-saxo-vts",
+          "peugeot-306-s16",
+          "bmw-z3-19-20"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -374,8 +376,11 @@
       "imports/2026-11-30/renault-megane-r26.json",
       "imports/2026-11-30/renault-twingo-1.json",
       "imports/2026-11-30/vw-golf-4-gti-25.json",
+      "imports/2026-12-23/bmw-z3-19-20.json",
+      "imports/2026-12-23/citroen-saxo-vts.json",
       "imports/2026-12-23/peugeot-206-rc.json",
       "imports/2026-12-23/peugeot-208-gti-30th.json",
+      "imports/2026-12-23/peugeot-306-s16.json",
       "imports/2026-12-23/porsche-911-997.json",
       "imports/2026-12-23/porsche-boxster-986.json",
       "imports/2026-12-23/porsche-boxster-987.json",
@@ -4451,6 +4456,89 @@
           "mot exclu « rallye »": 1
         },
         "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 15,
+        "min": 2000,
+        "p25": 4750,
+        "median": 7950,
+        "p75": 9860,
+        "max": 11980,
+        "avgKm": 170000,
+        "medianKm": 175000,
+        "refKm": 150000,
+        "refPrice": 7700,
+        "eurPer10kKm": 210,
+        "newListings": 13,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 70,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3333385081",
+            "title": "Citroën Saxo 1.4 VTS Exclusive (8 soupapes)",
+            "url": "https://www.leboncoin.fr/ad/voitures/3333385081",
+            "price": 2000,
+            "km": 265500,
+            "year": 1998,
+            "city": "Biard",
+            "expected": 5660,
+            "discountPct": 65
+          },
+          {
+            "id": "3330164476",
+            "title": "Saxo 1.4 vts",
+            "url": "https://www.leboncoin.fr/ad/voitures/3330164476",
+            "price": 4000,
+            "km": 190000,
+            "year": 2001,
+            "city": "Bricon",
+            "expected": 6870,
+            "discountPct": 42
+          },
+          {
+            "id": "3330871825",
+            "title": "Saxo Vts swap",
+            "url": "https://www.leboncoin.fr/ad/voitures/3330871825",
+            "price": 5000,
+            "km": 150000,
+            "year": 2001,
+            "city": "Le Bourg-d'Oisans",
+            "expected": 7700,
+            "discountPct": 35
+          },
+          {
+            "id": "3326992830",
+            "title": "Xsara VTS 167 phase 1",
+            "url": "https://www.leboncoin.fr/ad/voitures/3326992830",
+            "price": 4500,
+            "km": 215000,
+            "year": 1999,
+            "city": "Bonne",
+            "expected": 6340,
+            "discountPct": 29
+          },
+          {
+            "id": "3329800774",
+            "title": "Saxo vts 16v",
+            "url": "https://www.leboncoin.fr/ad/voitures/3329800774",
+            "price": 5500,
+            "km": 150000,
+            "year": 2002,
+            "city": "Petit-Bourg",
+            "expected": 7700,
+            "discountPct": 29
+          }
+        ],
+        "proShare": 0.27,
+        "rejected": 5,
+        "rejectedReasons": {
+          "mot obligatoire absent": 5
+        },
+        "truncated": true
       }
     ],
     "peugeot-306-s16": [
@@ -4946,6 +5034,89 @@
           "mot exclu « cabriolet »": 1
         },
         "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 11,
+        "min": 6000,
+        "p25": 9000,
+        "median": 12800,
+        "p75": 15250,
+        "max": 20000,
+        "avgKm": 208000,
+        "medianKm": 225000,
+        "refKm": 180000.00000000003,
+        "refPrice": 13020,
+        "eurPer10kKm": 200,
+        "newListings": 9,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 72,
+        "priceDrops": [
+          {
+            "id": "3286615377",
+            "title": "306 2L S16 3 portes",
+            "url": "https://www.leboncoin.fr/ad/voitures/3286615377",
+            "from": 10000,
+            "to": 9500,
+            "totalDropPct": 5
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3330425844",
+            "title": "Peugeot 206 s16",
+            "url": "https://www.leboncoin.fr/ad/voitures/3330425844",
+            "price": 6000,
+            "km": 250000,
+            "year": 1999,
+            "city": "Thiais",
+            "expected": 11590,
+            "discountPct": 48
+          },
+          {
+            "id": "3325405683",
+            "title": "Peugeot 306 2.0 S16 135",
+            "url": "https://www.leboncoin.fr/ad/voitures/3325405683",
+            "price": 8500,
+            "km": 106495,
+            "year": 2000,
+            "city": "Salies-du-Salat",
+            "expected": 14220,
+            "discountPct": 40
+          },
+          {
+            "id": "3329416866",
+            "title": "306 s16 acav",
+            "url": "https://www.leboncoin.fr/ad/voitures/3329416866",
+            "price": 7200,
+            "km": 233000,
+            "year": 1995,
+            "city": "Châteaubriant",
+            "expected": 11930,
+            "discountPct": 40
+          },
+          {
+            "id": "3286615377",
+            "title": "306 2L S16 3 portes",
+            "url": "https://www.leboncoin.fr/ad/voitures/3286615377",
+            "price": 9500,
+            "km": 215100,
+            "year": 1996,
+            "city": "Saint-Mathieu-de-Tréviers",
+            "expected": 12300,
+            "discountPct": 23
+          }
+        ],
+        "proShare": 0,
+        "rejected": 9,
+        "rejectedReasons": {
+          "mot obligatoire absent": 7,
+          "mot exclu « cabriolet »": 1,
+          "prix hors marché": 1
+        },
+        "truncated": true
       }
     ],
     "bmw-z3-19-20": [
@@ -5368,6 +5539,82 @@
           "mot exclu « 2.8i »": 1,
           "prix aberrant": 1,
           "prix hors marché": 2
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 10,
+        "min": 3890,
+        "p25": 8847,
+        "median": 10195,
+        "p75": 11740,
+        "max": 16400,
+        "avgKm": 156000,
+        "medianKm": 155000,
+        "refKm": 130000.00000000001,
+        "refPrice": 11720,
+        "eurPer10kKm": 460,
+        "newListings": 7,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 73,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3254235293",
+            "title": "MERCEDES-BENZ Classe SLK 230 Kompressor décapotable - Sièges chauffants - Bluetooth",
+            "url": "https://www.leboncoin.fr/ad/voitures/3254235293",
+            "price": 3890,
+            "km": 232775,
+            "year": 1997,
+            "city": "Colombes",
+            "expected": 9760,
+            "discountPct": 60
+          },
+          {
+            "id": "3255559402",
+            "title": "Bmw z3 1.9 - 1998",
+            "url": "https://www.leboncoin.fr/ad/voitures/3255559402",
+            "price": 8300,
+            "km": 140200,
+            "year": 1998,
+            "city": "Marseille",
+            "expected": 11240,
+            "discountPct": 26
+          },
+          {
+            "id": "3278515239",
+            "title": "BMW Z3 1.8i 116cv (E36)",
+            "url": "https://www.leboncoin.fr/ad/voitures/3278515239",
+            "price": 9890,
+            "km": 117000,
+            "year": 1996,
+            "city": "Cuincy",
+            "expected": 12320,
+            "discountPct": 20
+          },
+          {
+            "id": "3175462152",
+            "title": "Z3 1.9 140cv révisé ct ok",
+            "url": "https://www.leboncoin.fr/ad/voitures/3175462152",
+            "price": 8499,
+            "km": 165000,
+            "year": 1997,
+            "city": "Issy-les-Moulineaux",
+            "expected": 10090,
+            "discountPct": 16
+          }
+        ],
+        "proShare": 0.7,
+        "rejected": 10,
+        "rejectedReasons": {
+          "mot exclu « 2.8i »": 3,
+          "mot exclu « m roadster »": 1,
+          "mot exclu « m coupe »": 2,
+          "mot exclu « 2.8 »": 2,
+          "mot exclu « coupe »": 2
         },
         "truncated": true
       }

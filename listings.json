@@ -29391,7 +29391,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3303700536": {
@@ -29425,7 +29425,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3309627681": {
@@ -30107,6 +30107,448 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "gone": null
+    },
+    "3325093126": {
+      "title": "CITROEN SAXO VTS 16V CUP TRACKDAY - 1.6i 16V 162CV",
+      "url": "https://www.leboncoin.fr/ad/voitures/3325093126",
+      "city": "Cuers",
+      "year": 1999,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "83390",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 2500,
+      "price": 9990,
+      "firstPrice": 9990,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 9990
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3326992830": {
+      "title": "Xsara VTS 167 phase 1",
+      "url": "https://www.leboncoin.fr/ad/voitures/3326992830",
+      "city": "Bonne",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "74380",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 215000,
+      "price": 4500,
+      "firstPrice": 4500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 4500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3327734559": {
+      "title": "CITROEN SAXO VTS 1.6 8S 100 - Ph.2 / Noir Onyx / Jantes OZ / Suivi",
+      "url": "https://www.leboncoin.fr/ad/voitures/3327734559",
+      "city": "Grandvilliers",
+      "year": 2002,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "60210",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 71000,
+      "price": 9980,
+      "firstPrice": 9980,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 9980
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3329333608": {
+      "title": "Saxo vts 1l6 16v",
+      "url": "https://www.leboncoin.fr/ad/voitures/3329333608",
+      "city": "Plancher-Bas",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "70290",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 166500,
+      "price": 9000,
+      "firstPrice": 9000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 9000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3329619304": {
+      "title": "Citroën Saxo VTS 1.6 16v",
+      "url": "https://www.leboncoin.fr/ad/voitures/3329619304",
+      "city": "Angoulême",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "16000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 188000,
+      "price": 10500,
+      "firstPrice": 10500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 10500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3329800774": {
+      "title": "Saxo vts 16v",
+      "url": "https://www.leboncoin.fr/ad/voitures/3329800774",
+      "city": "Petit-Bourg",
+      "year": 2002,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "97170",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 150000,
+      "price": 5500,
+      "firstPrice": 5500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 5500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3330164476": {
+      "title": "Saxo 1.4 vts",
+      "url": "https://www.leboncoin.fr/ad/voitures/3330164476",
+      "city": "Bricon",
+      "year": 2001,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "52120",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 190000,
+      "price": 4000,
+      "firstPrice": 4000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 4000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3330248230": {
+      "title": "Saxo vts 16v",
+      "url": "https://www.leboncoin.fr/ad/voitures/3330248230",
+      "city": "Malaucène",
+      "year": 2001,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "84340",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 343000,
+      "price": 4490,
+      "firstPrice": 4490,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 4490
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3330871825": {
+      "title": "Saxo Vts swap",
+      "url": "https://www.leboncoin.fr/ad/voitures/3330871825",
+      "city": "Le Bourg-d'Oisans",
+      "year": 2001,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "38520",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 150000,
+      "price": 5000,
+      "firstPrice": 5000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 5000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3331044768": {
+      "title": "Saxo VTS",
+      "url": "https://www.leboncoin.fr/ad/voitures/3331044768",
+      "city": "Longuenesse",
+      "year": 2001,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "62219",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 221000,
+      "price": 7950,
+      "firstPrice": 7950,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 7950
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3331781888": {
+      "title": "Xsara vts sport",
+      "url": "https://www.leboncoin.fr/ad/voitures/3331781888",
+      "city": "Saint-Laurent-du-Var",
+      "year": 2002,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "06700",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 171689,
+      "price": 8599,
+      "firstPrice": 8599,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 8599
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333385081": {
+      "title": "Citroën Saxo 1.4 VTS Exclusive (8 soupapes)",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333385081",
+      "city": "Biard",
+      "year": 1998,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "86580",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 265500,
+      "price": 2000,
+      "firstPrice": 2000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 2000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333996365": {
+      "title": "Saxo vts 16v turbo",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333996365",
+      "city": "Montereau-Fault-Yonne",
+      "year": 2001,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "77130",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 180000,
+      "price": 6000,
+      "firstPrice": 6000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 6000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
     }
   },
   "peugeot-306-s16": {
@@ -30121,32 +30563,16 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Manuelle",
-        "powerDin": "155 Ch",
-        "powerFiscal": "11 Cv",
-        "color": "Gris",
-        "doors": "3",
-        "seats": "5",
-        "vehicleType": "Berline",
-        "critair": "Non classé",
-        "version": "306 2.0 S16 BV6 3p",
-        "finition": "S16",
-        "issuance": "06/1997",
         "zipcode": "41190",
-        "department": "Loir-et-Cher",
-        "region": "Centre",
-        "images": 3,
+        "department": null,
+        "region": null,
+        "images": null,
         "favorites": null,
         "boosted": null,
-        "urgent": false,
-        "hasPhone": false,
-        "expiresAt": "2026-12-05",
-        "others": {
-          "Dommages": "Bon état général",
-          "Sellerie": "Tout cuir",
-          "Équipements intérieurs": "Climatisation, Jantes en alliage, Toit ouvrant / Toit panoramique",
-          "Permis": "Avec permis",
-          "Importé": "false"
-        }
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
       },
       "km": 249000,
       "price": 12800,
@@ -30158,7 +30584,7 @@
         }
       ],
       "firstSeen": "2026-08-07",
-      "lastSeen": "2026-10-15",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3218818524": {
@@ -31628,16 +32054,20 @@
         "others": {}
       },
       "km": 215100,
-      "price": 10000,
+      "price": 9500,
       "firstPrice": 10000,
       "priceHistory": [
         {
           "date": "2026-10-15",
           "price": 10000
+        },
+        {
+          "date": "2026-12-23",
+          "price": 9500
         }
       ],
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-10-21",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3286754099": {
@@ -32683,9 +33113,349 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "gone": null
+    },
+    "3325405683": {
+      "title": "Peugeot 306 2.0 S16 135",
+      "url": "https://www.leboncoin.fr/ad/voitures/3325405683",
+      "city": "Salies-du-Salat",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "31260",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 106495,
+      "price": 8500,
+      "firstPrice": 8500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 8500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3327841539": {
+      "title": "Peugeot 306 GTI/S16",
+      "url": "https://www.leboncoin.fr/ad/voitures/3327841539",
+      "city": "Rouen",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "76000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 280000,
+      "price": 10000,
+      "firstPrice": 10000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 10000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3329416866": {
+      "title": "306 s16 acav",
+      "url": "https://www.leboncoin.fr/ad/voitures/3329416866",
+      "city": "Châteaubriant",
+      "year": 1995,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "44110",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 233000,
+      "price": 7200,
+      "firstPrice": 7200,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 7200
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3329853280": {
+      "title": "Peugeot 306 S16 Gti BV6 167cv",
+      "url": "https://www.leboncoin.fr/ad/voitures/3329853280",
+      "city": "Orchamps",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "39700",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 121000,
+      "price": 15500,
+      "firstPrice": 15500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 15500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3330425844": {
+      "title": "Peugeot 206 s16",
+      "url": "https://www.leboncoin.fr/ad/voitures/3330425844",
+      "city": "Thiais",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "94320",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 250000,
+      "price": 6000,
+      "firstPrice": 6000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 6000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3332318661": {
+      "title": "306 s16",
+      "url": "https://www.leboncoin.fr/ad/voitures/3332318661",
+      "city": "Val-de-Moder",
+      "year": 2000,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "67350",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 225000,
+      "price": 14500,
+      "firstPrice": 14500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 14500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3332320960": {
+      "title": "306 s16 bv6",
+      "url": "https://www.leboncoin.fr/ad/voitures/3332320960",
+      "city": "Le Crès",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "34920",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 133709,
+      "price": 18000,
+      "firstPrice": 18000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 18000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3334105477": {
+      "title": "306 s16 bv6 167cv",
+      "url": "https://www.leboncoin.fr/ad/voitures/3334105477",
+      "city": "Petite-Île",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "97429",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 305000,
+      "price": 15000,
+      "firstPrice": 15000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 15000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3334145135": {
+      "title": "Peugeot 306 s16 bv6",
+      "url": "https://www.leboncoin.fr/ad/voitures/3334145135",
+      "city": "Dunkerque",
+      "year": 1999,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "59140",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 165000,
+      "price": 20000,
+      "firstPrice": 20000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 20000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
     }
   },
   "bmw-z3-19-20": {
+    "3042009525": {
+      "title": "BMW Z3 2,8l 6 cylindres 08/1997",
+      "url": "https://www.leboncoin.fr/ad/voitures/3042009525",
+      "city": "Smarves",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "86240",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 156000,
+      "price": 16400,
+      "firstPrice": 16400,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 16400
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
     "3171562700": {
       "title": "BMW Z3 1.9i 140ch Pack M Sport tbé Cuir Clim",
       "url": "https://www.leboncoin.fr/ad/voitures/3171562700",
@@ -32722,6 +33492,40 @@
       ],
       "firstSeen": "2026-03-31",
       "lastSeen": "2026-10-01",
+      "gone": null
+    },
+    "3175462152": {
+      "title": "Z3 1.9 140cv révisé ct ok",
+      "url": "https://www.leboncoin.fr/ad/voitures/3175462152",
+      "city": "Issy-les-Moulineaux",
+      "year": 1997,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "92130",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 165000,
+      "price": 8499,
+      "firstPrice": 8499,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 8499
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3197947364": {
@@ -32869,7 +33673,7 @@
         "others": {}
       },
       "km": 154000,
-      "price": 7990,
+      "price": 9900,
       "firstPrice": 9990,
       "priceHistory": [
         {
@@ -32879,10 +33683,14 @@
         {
           "date": "2026-11-30",
           "price": 7990
+        },
+        {
+          "date": "2026-12-23",
+          "price": 9900
         }
       ],
       "firstSeen": "2026-08-10",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3220328214": {
@@ -33106,7 +33914,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3245061434",
       "city": "Courbépine",
       "year": 2000,
-      "pro": false,
+      "pro": true,
       "publishedAt": null,
       "details": {
         "fuel": "Essence",
@@ -33132,7 +33940,7 @@
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3245464697": {
@@ -33411,6 +34219,74 @@
       ],
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-02",
+      "gone": null
+    },
+    "3254235293": {
+      "title": "MERCEDES-BENZ Classe SLK 230 Kompressor décapotable - Sièges chauffants - Bluetooth",
+      "url": "https://www.leboncoin.fr/ad/voitures/3254235293",
+      "city": "Colombes",
+      "year": 1997,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Automatique",
+        "zipcode": "92700",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 232775,
+      "price": 3890,
+      "firstPrice": 3890,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 3890
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3255559402": {
+      "title": "Bmw z3 1.9 - 1998",
+      "url": "https://www.leboncoin.fr/ad/voitures/3255559402",
+      "city": "Marseille",
+      "year": 1998,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "13005",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 140200,
+      "price": 8300,
+      "firstPrice": 8300,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 8300
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3256683007": {
@@ -33892,33 +34768,16 @@
       "details": {
         "fuel": "Essence",
         "gearbox": "Manuelle",
-        "powerDin": "150 Ch",
-        "powerFiscal": "10 Cv",
-        "color": "Bleu",
-        "doors": "2",
-        "seats": "2",
-        "vehicleType": "Cabriolet",
-        "critair": "1",
-        "version": "Z3 M Roadster M 325ch",
-        "finition": "Base",
-        "issuance": "04/2000",
         "zipcode": "31820",
-        "department": "Haute-Garonne",
-        "region": "Midi-Pyrénées",
-        "images": 29,
+        "department": null,
+        "region": null,
+        "images": null,
         "favorites": null,
-        "boosted": true,
-        "urgent": false,
-        "hasPhone": true,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
         "expiresAt": null,
-        "others": {
-          "Permis": "Avec permis",
-          "VO récent": "false",
-          "custom_ref": "BHC_85C69B",
-          "Importé": "true",
-          "vehicle_history_report_status": "visible",
-          "spare_parts_availability": "Non renseignée"
-        }
+        "others": {}
       },
       "km": 165500,
       "price": 14990,
@@ -33930,7 +34789,7 @@
         }
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-10-15",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3271024428": {
@@ -34149,6 +35008,40 @@
       ],
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-10-01",
+      "gone": null
+    },
+    "3274001241": {
+      "title": "Bmw z3",
+      "url": "https://www.leboncoin.fr/ad/voitures/3274001241",
+      "city": "Sainte-Mère-Église",
+      "year": 2001,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "50480",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 155500,
+      "price": 10490,
+      "firstPrice": 10490,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 10490
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3275849956": {
@@ -34467,6 +35360,40 @@
       ],
       "firstSeen": "2026-09-28",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3278515239": {
+      "title": "BMW Z3 1.8i 116cv (E36)",
+      "url": "https://www.leboncoin.fr/ad/voitures/3278515239",
+      "city": "Cuincy",
+      "year": 1996,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "59553",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 117000,
+      "price": 9890,
+      "firstPrice": 9890,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 9890
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3279581397": {
@@ -35372,6 +36299,40 @@
       ],
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3323027836": {
+      "title": "BMW Z3 1.9i 116ch BVM ORIGINE FRANCE",
+      "url": "https://www.leboncoin.fr/ad/voitures/3323027836",
+      "city": "Distré",
+      "year": 2001,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "49400",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 114150,
+      "price": 10990,
+      "firstPrice": 10990,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 10990
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     }
   },
