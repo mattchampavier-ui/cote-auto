@@ -22418,16 +22418,20 @@
         "others": {}
       },
       "km": 150200,
-      "price": 12990,
+      "price": 12890,
       "firstPrice": 12990,
       "priceHistory": [
         {
           "date": "2026-11-30",
           "price": 12990
+        },
+        {
+          "date": "2026-12-23",
+          "price": 12890
         }
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3220887451": {
@@ -22750,7 +22754,7 @@
         }
       ],
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3248026868": {
@@ -22862,7 +22866,7 @@
         }
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3254332412": {
@@ -24247,7 +24251,7 @@
       "gone": null
     },
     "3279438511": {
-      "title": "Renault Clio 2 RS (Phase III) 2.0 16v 180ch",
+      "title": "Renault Clio 2 RS (Phase III) 2.0 16v 182ch",
       "url": "https://www.leboncoin.fr/ad/voitures/3279438511",
       "city": "Saintes",
       "year": 2004,
@@ -24267,17 +24271,21 @@
         "expiresAt": null,
         "others": {}
       },
-      "km": 175000,
-      "price": 11990,
+      "km": 173990,
+      "price": 9990,
       "firstPrice": 11990,
       "priceHistory": [
         {
           "date": "2026-10-21",
           "price": 11990
+        },
+        {
+          "date": "2026-12-23",
+          "price": 9990
         }
       ],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-10-21",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3279867090": {
@@ -25149,7 +25157,7 @@
       "url": "https://www.leboncoin.fr/ad/voitures/3292957337",
       "city": "Sélestat",
       "year": 2000,
-      "pro": false,
+      "pro": true,
       "publishedAt": "2026-10-31",
       "details": {
         "fuel": "Essence",
@@ -25175,7 +25183,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3294169508": {
@@ -25549,7 +25557,7 @@
         }
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3312160813": {
@@ -25574,16 +25582,20 @@
         "others": {}
       },
       "km": 159990,
-      "price": 10990,
+      "price": 9990,
       "firstPrice": 10990,
       "priceHistory": [
         {
           "date": "2026-11-30",
           "price": 10990
+        },
+        {
+          "date": "2026-12-23",
+          "price": 9990
         }
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3312333950": {
@@ -25652,6 +25664,40 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
+      "gone": null
+    },
+    "3312956815": {
+      "title": "Renault Clio II 2.0 RS 2.0 16 V - 170cv / Suivi / 2e main / Bleu Méthyl / Bandes Gordini",
+      "url": "https://www.leboncoin.fr/ad/voitures/3312956815",
+      "city": "Vaivre-et-Montoille",
+      "year": 2001,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "70000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 159500,
+      "price": 10990,
+      "firstPrice": 10990,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 10990
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3315467342": {
@@ -25958,6 +26004,176 @@
       ],
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3326309394": {
+      "title": "Renault Clio II RS Phase 2 2.0 i 172 ch | FRANÇAISE | Jantes Speedline Groupe A Corse | Ligne Inox Car",
+      "url": "https://www.leboncoin.fr/ad/voitures/3326309394",
+      "city": "Riorges",
+      "year": 2001,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "42153",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 180000,
+      "price": 9990,
+      "firstPrice": 9990,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 9990
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3327041827": {
+      "title": "Renault Clio 2 RS Phase 3 182 cv",
+      "url": "https://www.leboncoin.fr/ad/voitures/3327041827",
+      "city": "Chambéry",
+      "year": 2004,
+      "pro": true,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "73000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 210600,
+      "price": 5990,
+      "firstPrice": 5990,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 5990
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333774831": {
+      "title": "Clio 2 rs",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333774831",
+      "city": "Périgueux",
+      "year": 2001,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "24000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 226000,
+      "price": 9500,
+      "firstPrice": 9500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 9500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333956276": {
+      "title": "Clio 2 rs 172cv",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333956276",
+      "city": "Pont-du-Château",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "63430",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 214000,
+      "price": 7900,
+      "firstPrice": 7900,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 7900
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3334182793": {
+      "title": "Clio 2 RS",
+      "url": "https://www.leboncoin.fr/ad/voitures/3334182793",
+      "city": "Carcassonne",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "11000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 144850,
+      "price": 5750,
+      "firstPrice": 5750,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 5750
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     }
   },

@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "porsche-boxster-987"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "renault-twingo-1"
         ],
         "empty": [],
@@ -307,6 +297,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "renault-clio-2-rs"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -378,7 +378,8 @@
       "imports/2026-12-23/peugeot-208-gti-30th.json",
       "imports/2026-12-23/porsche-911-997.json",
       "imports/2026-12-23/porsche-boxster-986.json",
-      "imports/2026-12-23/porsche-boxster-987.json"
+      "imports/2026-12-23/porsche-boxster-987.json",
+      "imports/2026-12-23/renault-clio-2-rs.json"
     ]
   },
   "snapshots": {
@@ -3796,6 +3797,94 @@
           "mot exclu « v6 »": 2,
           "mot exclu « clio iii »": 2,
           "mot exclu « clio 3 »": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 13,
+        "min": 5750,
+        "p25": 7900,
+        "median": 9500,
+        "p75": 9990,
+        "max": 12890,
+        "avgKm": 175000,
+        "medianKm": 174000,
+        "refKm": 160000,
+        "refPrice": 9520,
+        "eurPer10kKm": 230,
+        "newListings": 6,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 75,
+        "priceDrops": [
+          {
+            "id": "3279438511",
+            "title": "Renault Clio 2 RS (Phase III) 2.0 16v 182ch",
+            "url": "https://www.leboncoin.fr/ad/voitures/3279438511",
+            "from": 11990,
+            "to": 9990,
+            "totalDropPct": 16.7
+          },
+          {
+            "id": "3203406301",
+            "title": "Renault CLIO II RS (RENAULT SPORT) 2.0 182CV ...... PARC OUVERT 7/7 SUR RDV .....",
+            "url": "https://www.leboncoin.fr/ad/voitures/3203406301",
+            "from": 12990,
+            "to": 12890,
+            "totalDropPct": 0.8
+          },
+          {
+            "id": "3312160813",
+            "title": "Renault Clio II PHASES 2 RS 3 PORTES 2.0 i 16V 172CH - ENTRETIEN À JOUR",
+            "url": "https://www.leboncoin.fr/ad/voitures/3312160813",
+            "from": 10990,
+            "to": 9990,
+            "totalDropPct": 9.1
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3334182793",
+            "title": "Clio 2 RS",
+            "url": "https://www.leboncoin.fr/ad/voitures/3334182793",
+            "price": 5750,
+            "km": 144850,
+            "year": 2003,
+            "city": "Carcassonne",
+            "expected": 9850,
+            "discountPct": 42
+          },
+          {
+            "id": "3327041827",
+            "title": "Renault Clio 2 RS Phase 3 182 cv",
+            "url": "https://www.leboncoin.fr/ad/voitures/3327041827",
+            "price": 5990,
+            "km": 210600,
+            "year": 2004,
+            "city": "Chambéry",
+            "expected": 8350,
+            "discountPct": 28
+          },
+          {
+            "id": "3309067630",
+            "title": "RENAULT CLIO RS - 2.0i 16V - Renault Sport Limited - PHASE 1",
+            "url": "https://www.leboncoin.fr/ad/voitures/3309067630",
+            "price": 6990,
+            "km": 170000,
+            "year": 2001,
+            "city": "Rixheim",
+            "expected": 9290,
+            "discountPct": 25
+          }
+        ],
+        "proShare": 0.77,
+        "rejected": 7,
+        "rejectedReasons": {
+          "mot exclu « v6 »": 1,
+          "variante non reconnue": 2,
+          "mot exclu « clio 3 »": 4
         },
         "truncated": true
       }
