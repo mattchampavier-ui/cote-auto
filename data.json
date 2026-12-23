@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "renault-clio-2-rs"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "citroen-saxo-vts"
         ],
         "empty": [],
@@ -310,6 +300,17 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "mazda-mx5-na",
+          "renault-megane-r26"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -381,13 +382,15 @@
       "imports/2026-12-23/bmw-z3-19-20.json",
       "imports/2026-12-23/citroen-saxo-vts.json",
       "imports/2026-12-23/honda-s2000.json",
+      "imports/2026-12-23/mazda-mx5-na.json",
       "imports/2026-12-23/peugeot-206-rc.json",
       "imports/2026-12-23/peugeot-208-gti-30th.json",
       "imports/2026-12-23/peugeot-306-s16.json",
       "imports/2026-12-23/porsche-911-997.json",
       "imports/2026-12-23/porsche-boxster-986.json",
       "imports/2026-12-23/porsche-boxster-987.json",
-      "imports/2026-12-23/renault-clio-2-rs.json"
+      "imports/2026-12-23/renault-clio-2-rs.json",
+      "imports/2026-12-23/renault-megane-r26.json"
     ]
   },
   "snapshots": {
@@ -6565,6 +6568,79 @@
           "mot exclu « nb »": 1
         },
         "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 15,
+        "min": 6000,
+        "p25": 10000,
+        "median": 12500,
+        "p75": 14950,
+        "max": 19990,
+        "avgKm": 147000,
+        "medianKm": 150000,
+        "refKm": 160000,
+        "refPrice": 11760,
+        "eurPer10kKm": 520,
+        "newListings": 12,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 71,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3326273148",
+            "title": "Mx5 NA 1.6l",
+            "url": "https://www.leboncoin.fr/ad/voitures/3326273148",
+            "price": 6900,
+            "km": 150000,
+            "year": 1997,
+            "city": "Annecy",
+            "expected": 12270,
+            "discountPct": 44
+          },
+          {
+            "id": "3284329110",
+            "title": "Mx5 na ct a faire",
+            "url": "https://www.leboncoin.fr/ad/voitures/3284329110",
+            "price": 6000,
+            "km": 267500,
+            "year": 1992,
+            "city": "Pontarlier",
+            "expected": 9220,
+            "discountPct": 35
+          },
+          {
+            "id": "3327041794",
+            "title": "Bmw Z3 Roadster 1.8 115ch Bvm5 (E36), origine France en très bel état",
+            "url": "https://www.leboncoin.fr/ad/voitures/3327041794",
+            "price": 8900,
+            "km": 166900,
+            "year": 1996,
+            "city": "Lamasquère",
+            "expected": 11400,
+            "discountPct": 22
+          },
+          {
+            "id": "3289563667",
+            "title": "Mazda MX5 NA",
+            "url": "https://www.leboncoin.fr/ad/voitures/3289563667",
+            "price": 13500,
+            "km": 73500,
+            "year": 1995,
+            "city": "Nevers",
+            "expected": 16210,
+            "discountPct": 17
+          }
+        ],
+        "proShare": 0.27,
+        "rejected": 5,
+        "rejectedReasons": {
+          "mot exclu « nb »": 4,
+          "mot exclu « accidente »": 1
+        },
+        "truncated": true
       }
     ],
     "peugeot-205-gti": [
@@ -8202,6 +8278,74 @@
         "rejected": 2,
         "rejectedReasons": {
           "variante non reconnue": 2
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 18,
+        "min": 14900,
+        "p25": 20050,
+        "median": 23240,
+        "p75": 24998,
+        "max": 29990,
+        "avgKm": 110000,
+        "medianKm": 104000,
+        "refKm": 100000.00000000001,
+        "refPrice": 23120,
+        "eurPer10kKm": 660,
+        "newListings": 6,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 61,
+        "priceDrops": [
+          {
+            "id": "3262231451",
+            "title": "Renault Megane 2.0 R.S F1 TEAM R26 Série limitée (Échappement N° 25/34)",
+            "url": "https://www.leboncoin.fr/ad/voitures/3262231451",
+            "from": 24000,
+            "to": 23490,
+            "totalDropPct": 7.9
+          },
+          {
+            "id": "3301559866",
+            "title": "MÉGANE 2 RS F1 Team R26",
+            "url": "https://www.leboncoin.fr/ad/voitures/3301559866",
+            "from": 22150,
+            "to": 20950,
+            "totalDropPct": 5.4
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3152592919",
+            "title": "Renault megane rs 2.0t 16v 230 f1 team r26 numerotee 41mkm",
+            "url": "https://www.leboncoin.fr/ad/voitures/3152592919",
+            "price": 18900,
+            "km": 41461,
+            "year": 2007,
+            "city": "Sorgues",
+            "expected": 25660,
+            "discountPct": 26
+          },
+          {
+            "id": "3301675566",
+            "title": "Renault MEGANE II (2) 2.0 T RS F1 TEAM R26 / NON HOMOLOGUÉ ROUTE / USAGE CIRCUIT, PISTE, TRACKDAY",
+            "url": "https://www.leboncoin.fr/ad/voitures/3301675566",
+            "price": 14900,
+            "km": 179700,
+            "year": 2007,
+            "city": "Les Sables-d'Olonne",
+            "expected": 18500,
+            "discountPct": 19
+          }
+        ],
+        "proShare": 0.67,
+        "rejected": 2,
+        "rejectedReasons": {
+          "variante non reconnue": 1,
+          "prix hors marché": 1
         },
         "truncated": true
       }
