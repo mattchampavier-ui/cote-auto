@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "peugeot-206-rc"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "renault-clio-2-rs"
         ],
         "empty": [],
@@ -309,6 +299,17 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "alfa-156-v6",
+          "honda-s2000"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -376,8 +377,10 @@
       "imports/2026-11-30/renault-megane-r26.json",
       "imports/2026-11-30/renault-twingo-1.json",
       "imports/2026-11-30/vw-golf-4-gti-25.json",
+      "imports/2026-12-23/alfa-156-v6.json",
       "imports/2026-12-23/bmw-z3-19-20.json",
       "imports/2026-12-23/citroen-saxo-vts.json",
+      "imports/2026-12-23/honda-s2000.json",
       "imports/2026-12-23/peugeot-206-rc.json",
       "imports/2026-12-23/peugeot-208-gti-30th.json",
       "imports/2026-12-23/peugeot-306-s16.json",
@@ -6021,6 +6024,35 @@
           "mot obligatoire absent": 1
         },
         "truncated": false
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 4,
+        "min": 6000,
+        "p25": 6150,
+        "median": 6345,
+        "p75": 6865,
+        "max": 7990,
+        "avgKm": 202000,
+        "medianKm": 198000,
+        "refKm": 200000.00000000003,
+        "refPrice": 6350,
+        "eurPer10kKm": null,
+        "newListings": 1,
+        "sold": 5,
+        "soldMedianDays": 19,
+        "activeMedianAge": 75,
+        "priceDrops": [],
+        "bargains": [],
+        "proShare": 0.25,
+        "rejected": 5,
+        "rejectedReasons": {
+          "mot exclu « gta »": 2,
+          "mot obligatoire absent": 1,
+          "prix hors marché": 2
+        },
+        "truncated": false
       }
     ],
     "mazda-mx5-na": [
@@ -7569,6 +7601,128 @@
           }
         ],
         "proShare": 0.9,
+        "rejected": 0,
+        "rejectedReasons": {},
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 20,
+        "min": 9490,
+        "p25": 14598,
+        "median": 25490,
+        "p75": 35498,
+        "max": 52990,
+        "avgKm": 116000,
+        "medianKm": 117000,
+        "refKm": 140000,
+        "refPrice": 23630,
+        "eurPer10kKm": 1500,
+        "newListings": 7,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 86,
+        "priceDrops": [
+          {
+            "id": "3319164582",
+            "title": "HONDA S2000 2.0 i-VTEC COUPE . PHASE 2",
+            "url": "https://www.leboncoin.fr/ad/voitures/3319164582",
+            "from": 35790,
+            "to": 34990,
+            "totalDropPct": 2.2
+          },
+          {
+            "id": "3318801433",
+            "title": "Honda S2000 2003",
+            "url": "https://www.leboncoin.fr/ad/voitures/3318801433",
+            "from": 15500,
+            "to": 14800,
+            "totalDropPct": 4.5
+          },
+          {
+            "id": "3285088951",
+            "title": "HONDA S2000 (AP) 2.0 i VTEC Roadster 240cv",
+            "url": "https://www.leboncoin.fr/ad/voitures/3285088951",
+            "from": 47990,
+            "to": 45990,
+            "totalDropPct": 4.2
+          },
+          {
+            "id": "3279756140",
+            "title": "PORSCHE 911 996 Carrera Cabriolet 3.6",
+            "url": "https://www.leboncoin.fr/ad/voitures/3279756140",
+            "from": 37990,
+            "to": 36990,
+            "totalDropPct": 2.6
+          },
+          {
+            "id": "3288938656",
+            "title": "Porsche Boxster 987 - 2.7 FLAT 6 / 245 Ch",
+            "url": "https://www.leboncoin.fr/ad/voitures/3288938656",
+            "from": 25990,
+            "to": 24490,
+            "totalDropPct": 5.8
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3296454630",
+            "title": "Mazda MX-5 1.8 126 ch BVM5 Elégance Pack Clim 1.8",
+            "url": "https://www.leboncoin.fr/ad/voitures/3296454630",
+            "price": 9490,
+            "km": 92000,
+            "year": 2008,
+            "city": "Vétraz-Monthoux",
+            "expected": 30840,
+            "discountPct": 69
+          },
+          {
+            "id": "3307702863",
+            "title": "Bmw Z3 Roadster (E36) 1.9i 116 (1ère main)",
+            "url": "https://www.leboncoin.fr/ad/voitures/3307702863",
+            "price": 10990,
+            "km": 119400,
+            "year": 2001,
+            "city": "Pont-l'Évêque",
+            "expected": 26720,
+            "discountPct": 59
+          },
+          {
+            "id": "3330579365",
+            "title": "BMW Z4 (E85) ROADSTER 3.0i / SIEGES CHAUFFANTS & ELECTRIQUES / PEU KILOMETRE",
+            "url": "https://www.leboncoin.fr/ad/voitures/3330579365",
+            "price": 13899,
+            "km": 130144,
+            "year": 2003,
+            "city": "Marolles-en-Hurepoix",
+            "expected": 25110,
+            "discountPct": 45
+          },
+          {
+            "id": "3318634942",
+            "title": "Bmw Z4 3.0 i 231cv / capote neuve",
+            "url": "https://www.leboncoin.fr/ad/voitures/3318634942",
+            "price": 12490,
+            "km": 159000,
+            "year": 2004,
+            "city": "Petite-Forêt",
+            "expected": 20770,
+            "discountPct": 40
+          },
+          {
+            "id": "3331475296",
+            "title": "BMW Z3 Roadster 2.0i 150 ch 6 cylindres cabriolet",
+            "url": "https://www.leboncoin.fr/ad/voitures/3331475296",
+            "price": 13990,
+            "km": 164462,
+            "year": 2000,
+            "city": "Le Soler",
+            "expected": 19950,
+            "discountPct": 30
+          }
+        ],
+        "proShare": 0.85,
         "rejected": 0,
         "rejectedReasons": {},
         "truncated": true
