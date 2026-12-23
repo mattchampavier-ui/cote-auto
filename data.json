@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "peugeot-306-s16"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "bmw-z3-19-20"
         ],
         "empty": [],
@@ -311,6 +301,17 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "renault-twingo-1",
+          "vw-golf-4-gti-25"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -391,7 +392,9 @@
       "imports/2026-12-23/porsche-boxster-986.json",
       "imports/2026-12-23/porsche-boxster-987.json",
       "imports/2026-12-23/renault-clio-2-rs.json",
-      "imports/2026-12-23/renault-megane-r26.json"
+      "imports/2026-12-23/renault-megane-r26.json",
+      "imports/2026-12-23/renault-twingo-1.json",
+      "imports/2026-12-23/vw-golf-4-gti-25.json"
     ]
   },
   "snapshots": {
@@ -2759,6 +2762,58 @@
         "rejectedReasons": {
           "variante non reconnue": 16,
           "mot exclu « twingo ii »": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 4,
+        "min": 2980,
+        "p25": 3145,
+        "median": 4095,
+        "p75": 4990,
+        "max": 4990,
+        "avgKm": 123000,
+        "medianKm": 116000,
+        "refKm": 150000,
+        "refPrice": 4100,
+        "eurPer10kKm": null,
+        "newListings": 3,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 80,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3201621635",
+            "title": "RENAULT TWINGO PACK AUTHENTIQUE 1.2 60Ch Toit Ouvrant Garantie 12 mois",
+            "url": "https://www.leboncoin.fr/ad/voitures/3201621635",
+            "price": 2980,
+            "km": 164500,
+            "year": 2003,
+            "city": "Barberey-Saint-Sulpice",
+            "expected": 4100,
+            "discountPct": 27
+          },
+          {
+            "id": "3333652375",
+            "title": "Renault Twingo Open Air",
+            "url": "https://www.leboncoin.fr/ad/voitures/3333652375",
+            "price": 3200,
+            "km": 115000,
+            "year": 2002,
+            "city": "Saint-Geniès-de-Comolas",
+            "expected": 4100,
+            "discountPct": 22
+          }
+        ],
+        "proShare": 0.25,
+        "rejected": 16,
+        "rejectedReasons": {
+          "variante non reconnue": 13,
+          "mot exclu « twingo ii »": 1,
+          "mot exclu « twingo 2 »": 2
         },
         "truncated": true
       }
@@ -8595,6 +8650,46 @@
         "rejected": 3,
         "rejectedReasons": {
           "mot exclu « tdi »": 3
+        },
+        "truncated": false
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 2,
+        "min": 9500,
+        "p25": 10625,
+        "median": 11750,
+        "p75": 12875,
+        "max": 14000,
+        "avgKm": 174000,
+        "medianKm": 174000,
+        "refKm": 200000.00000000003,
+        "refPrice": 11750,
+        "eurPer10kKm": null,
+        "newListings": 1,
+        "sold": 2,
+        "soldMedianDays": 16,
+        "activeMedianAge": 15,
+        "priceDrops": [],
+        "bargains": [
+          {
+            "id": "3328162505",
+            "title": "Golf 4 gti 25 anniversaire",
+            "url": "https://www.leboncoin.fr/ad/voitures/3328162505",
+            "price": 9500,
+            "km": 196000,
+            "year": 2001,
+            "city": "Laval",
+            "expected": 11750,
+            "discountPct": 19
+          }
+        ],
+        "proShare": 0,
+        "rejected": 3,
+        "rejectedReasons": {
+          "variante non reconnue": 1,
+          "mot exclu « tdi »": 2
         },
         "truncated": false
       }
