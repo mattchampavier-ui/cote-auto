@@ -1,21 +1,9 @@
 {
   "_comment": "Historique des relevés, ajoutés par le robot (jamais réécrits). Les relevés « manuel » du 08/09/2026 sont l'amorce de départ.",
   "meta": {
-    "lastRun": "2026-11-30",
+    "lastRun": "2026-12-23",
     "lastRecap": "2026-11",
     "runs": [
-      {
-        "date": "2026-11-02",
-        "source": "chrome",
-        "ok": [
-          "peugeot-205-gti",
-          "honda-s2000",
-          "renault-megane-r26"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
       {
         "date": "2026-11-23",
         "source": "chrome",
@@ -308,6 +296,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "peugeot-208-gti-30th"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -374,7 +372,8 @@
       "imports/2026-11-30/renault-clio-2-rs.json",
       "imports/2026-11-30/renault-megane-r26.json",
       "imports/2026-11-30/renault-twingo-1.json",
-      "imports/2026-11-30/vw-golf-4-gti-25.json"
+      "imports/2026-11-30/vw-golf-4-gti-25.json",
+      "imports/2026-12-23/peugeot-208-gti-30th.json"
     ]
   },
   "snapshots": {
@@ -685,6 +684,81 @@
         "rejected": 3,
         "rejectedReasons": {
           "variante non reconnue": 3
+        },
+        "truncated": false
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 13,
+        "min": 11490,
+        "p25": 14000,
+        "median": 16000,
+        "p75": 17900,
+        "max": 22490,
+        "avgKm": 102000,
+        "medianKm": 108000,
+        "refKm": 100000,
+        "refPrice": 16380,
+        "eurPer10kKm": 730,
+        "newListings": 5,
+        "sold": 3,
+        "soldMedianDays": 62,
+        "activeMedianAge": 30,
+        "priceDrops": [
+          {
+            "id": "3278215050",
+            "title": "Peugeot 208 generation-i 1.6 thp 210 gti 30th peugeot sport - edition numerotée/garantie 12 mois",
+            "url": "https://www.leboncoin.fr/ad/voitures/3278215050",
+            "from": 11990,
+            "to": 11490,
+            "totalDropPct": 11.5
+          },
+          {
+            "id": "3164531752",
+            "title": "Peugeot 208 GTi 1.6 30Th Numérotée 898",
+            "url": "https://www.leboncoin.fr/ad/voitures/3164531752",
+            "from": 23490,
+            "to": 22490,
+            "totalDropPct": 4.3
+          },
+          {
+            "id": "3304795278",
+            "title": "Peugeot 208 gti 30th",
+            "url": "https://www.leboncoin.fr/ad/voitures/3304795278",
+            "from": 16900,
+            "to": 16000,
+            "totalDropPct": 8.6
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3278215050",
+            "title": "Peugeot 208 generation-i 1.6 thp 210 gti 30th peugeot sport - edition numerotée/garantie 12 mois",
+            "url": "https://www.leboncoin.fr/ad/voitures/3278215050",
+            "price": 11490,
+            "km": 130000,
+            "year": 2015,
+            "city": "Ville-la-Grand",
+            "expected": 14210,
+            "discountPct": 19
+          },
+          {
+            "id": "3311337674",
+            "title": "208 GTI 30th",
+            "url": "https://www.leboncoin.fr/ad/voitures/3311337674",
+            "price": 13000,
+            "km": 108000,
+            "year": 2015,
+            "city": "Six-Fours-les-Plages",
+            "expected": 15800,
+            "discountPct": 18
+          }
+        ],
+        "proShare": 0.31,
+        "rejected": 6,
+        "rejectedReasons": {
+          "variante non reconnue": 6
         },
         "truncated": false
       }
