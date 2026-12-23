@@ -1768,7 +1768,7 @@
         "others": {}
       },
       "km": 121500,
-      "price": 10990,
+      "price": 9990,
       "firstPrice": 11990,
       "priceHistory": [
         {
@@ -1778,10 +1778,14 @@
         {
           "date": "2026-11-02",
           "price": 10990
+        },
+        {
+          "date": "2026-12-23",
+          "price": 9990
         }
       ],
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3280598049": {
@@ -3404,16 +3408,20 @@
         "others": {}
       },
       "km": 68000,
-      "price": 14990,
+      "price": 12880,
       "firstPrice": 14990,
       "priceHistory": [
         {
           "date": "2026-11-23",
           "price": 14990
+        },
+        {
+          "date": "2026-12-23",
+          "price": 12880
         }
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-23",
       "gone": null
     },
     "3313514200": {
@@ -3754,6 +3762,210 @@
       ],
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
+      "gone": null
+    },
+    "3332900542": {
+      "title": "Peugeot 206 RC",
+      "url": "https://www.leboncoin.fr/ad/voitures/3332900542",
+      "city": "Chamalières",
+      "year": 2006,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "63400",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 112800,
+      "price": 12000,
+      "firstPrice": 12000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 12000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333173495": {
+      "title": "206 rc",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333173495",
+      "city": "Bourg-en-Bresse",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "01000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 128000,
+      "price": 12500,
+      "firstPrice": 12500,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 12500
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333259846": {
+      "title": "Peugeot 206 2.0 rc",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333259846",
+      "city": "Saint-Grégoire",
+      "year": 2006,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "35760",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 152000,
+      "price": 11990,
+      "firstPrice": 11990,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 11990
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333386109": {
+      "title": "206 rc",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333386109",
+      "city": "Hayange",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "57700",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 206000,
+      "price": 6800,
+      "firstPrice": 6800,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 6800
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333426401": {
+      "title": "Peugeot 206 RC 2.0 16V 177 ch",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333426401",
+      "city": "Pesmes",
+      "year": 2004,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "70140",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 120000,
+      "price": 12490,
+      "firstPrice": 12490,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 12490
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "gone": null
+    },
+    "3333719755": {
+      "title": "206 Rc d’origine",
+      "url": "https://www.leboncoin.fr/ad/voitures/3333719755",
+      "city": "Amiens",
+      "year": 2003,
+      "pro": false,
+      "publishedAt": null,
+      "details": {
+        "fuel": "Essence",
+        "gearbox": "Manuelle",
+        "zipcode": "80000",
+        "department": null,
+        "region": null,
+        "images": null,
+        "favorites": null,
+        "boosted": null,
+        "urgent": null,
+        "hasPhone": null,
+        "expiresAt": null,
+        "others": {}
+      },
+      "km": 150000,
+      "price": 10000,
+      "firstPrice": 10000,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 10000
+        }
+      ],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "gone": null
     }
   },

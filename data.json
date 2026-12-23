@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "porsche-boxster-986"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "porsche-boxster-987"
         ],
         "empty": [],
@@ -307,6 +297,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "peugeot-206-rc"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -374,6 +374,7 @@
       "imports/2026-11-30/renault-megane-r26.json",
       "imports/2026-11-30/renault-twingo-1.json",
       "imports/2026-11-30/vw-golf-4-gti-25.json",
+      "imports/2026-12-23/peugeot-206-rc.json",
       "imports/2026-12-23/peugeot-208-gti-30th.json",
       "imports/2026-12-23/porsche-911-997.json",
       "imports/2026-12-23/porsche-boxster-986.json",
@@ -3190,6 +3191,66 @@
           "mot obligatoire absent": 4,
           "mot exclu « 1.6 »": 1,
           "mot exclu « 206 cc »": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 8,
+        "min": 6800,
+        "p25": 9998,
+        "median": 11995,
+        "p75": 12493,
+        "max": 12880,
+        "avgKm": 132000,
+        "medianKm": 125000,
+        "refKm": 150000,
+        "refPrice": 10330,
+        "eurPer10kKm": 420,
+        "newListings": 6,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 78,
+        "priceDrops": [
+          {
+            "id": "3280307630",
+            "title": "Peugeot 206 2.0 177ch RC",
+            "url": "https://www.leboncoin.fr/ad/voitures/3280307630",
+            "from": 10990,
+            "to": 9990,
+            "totalDropPct": 16.7
+          },
+          {
+            "id": "3313107224",
+            "title": "Peugeot 206 2.0e - 180 RC",
+            "url": "https://www.leboncoin.fr/ad/voitures/3313107224",
+            "from": 14990,
+            "to": 12880,
+            "totalDropPct": 14.1
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3333386109",
+            "title": "206 rc",
+            "url": "https://www.leboncoin.fr/ad/voitures/3333386109",
+            "price": 6800,
+            "km": 206000,
+            "year": 2003,
+            "city": "Hayange",
+            "expected": 9560,
+            "discountPct": 29
+          }
+        ],
+        "proShare": 0.25,
+        "rejected": 12,
+        "rejectedReasons": {
+          "mot obligatoire absent": 4,
+          "mot exclu « 1.6 »": 3,
+          "mot exclu « 206 cc »": 3,
+          "mot exclu « hdi »": 1,
+          "prix hors marché": 1
         },
         "truncated": true
       }
