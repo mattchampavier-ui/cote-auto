@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "porsche-911-997"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "porsche-boxster-986"
         ],
         "empty": [],
@@ -306,6 +296,17 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "porsche-boxster-986",
+          "porsche-boxster-987"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -374,7 +375,9 @@
       "imports/2026-11-30/renault-twingo-1.json",
       "imports/2026-11-30/vw-golf-4-gti-25.json",
       "imports/2026-12-23/peugeot-208-gti-30th.json",
-      "imports/2026-12-23/porsche-911-997.json"
+      "imports/2026-12-23/porsche-911-997.json",
+      "imports/2026-12-23/porsche-boxster-986.json",
+      "imports/2026-12-23/porsche-boxster-987.json"
     ]
   },
   "snapshots": {
@@ -1731,6 +1734,74 @@
           "mot obligatoire absent": 4
         },
         "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 15,
+        "min": 14990,
+        "p25": 18140,
+        "median": 18990,
+        "p75": 21240,
+        "max": 25600,
+        "avgKm": 140000,
+        "medianKm": 140000,
+        "refKm": 110000,
+        "refPrice": 20550,
+        "eurPer10kKm": 330,
+        "newListings": 8,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 81,
+        "priceDrops": [
+          {
+            "id": "3106206580",
+            "title": "Porsche BOXSTER (986) 2.7 220cv",
+            "url": "https://www.leboncoin.fr/ad/voitures/3106206580",
+            "from": 19990,
+            "to": 18990,
+            "totalDropPct": 5
+          },
+          {
+            "id": "3227346667",
+            "title": "Porsche Boxster 986 2.7 228 ch BVM",
+            "url": "https://www.leboncoin.fr/ad/voitures/3227346667",
+            "from": 20990,
+            "to": 20490,
+            "totalDropPct": 2.4
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3162894639",
+            "title": "Porsche Boxster 986 2.7 Cabriolet 230 ch Tiptronic",
+            "url": "https://www.leboncoin.fr/ad/voitures/3162894639",
+            "price": 14990,
+            "km": 164000,
+            "year": 2004,
+            "city": "Limoges",
+            "expected": 18760,
+            "discountPct": 20
+          },
+          {
+            "id": "3334142127",
+            "title": "Porsche Boxster 986",
+            "url": "https://www.leboncoin.fr/ad/voitures/3334142127",
+            "price": 16000,
+            "km": 160000,
+            "year": 1997,
+            "city": "Verdun",
+            "expected": 18900,
+            "discountPct": 15
+          }
+        ],
+        "proShare": 0.87,
+        "rejected": 5,
+        "rejectedReasons": {
+          "mot obligatoire absent": 3,
+          "prix hors marché": 2
+        },
+        "truncated": true
       }
     ],
     "porsche-boxster-987": [
@@ -2247,6 +2318,73 @@
         "rejected": 4,
         "rejectedReasons": {
           "mot obligatoire absent": 4
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 17,
+        "min": 25000,
+        "p25": 27990,
+        "median": 29990,
+        "p75": 36490,
+        "max": 44990,
+        "avgKm": 97000,
+        "medianKm": 93000,
+        "refKm": 80000,
+        "refPrice": 33890,
+        "eurPer10kKm": 1220,
+        "newListings": 10,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 75,
+        "priceDrops": [
+          {
+            "id": "3279404639",
+            "title": "PORSCHE BOXSTER (987) S - 3.2 280 BVM6 - Suivi Complet & Origine France - PSE - Garantie 12 Mois",
+            "url": "https://www.leboncoin.fr/ad/voitures/3279404639",
+            "from": 27990,
+            "to": 27490,
+            "totalDropPct": 1.8
+          },
+          {
+            "id": "3278205054",
+            "title": "Porsche boxster s 3.4 310 pdk type 987",
+            "url": "https://www.leboncoin.fr/ad/voitures/3278205054",
+            "from": 45990,
+            "to": 44990,
+            "totalDropPct": 2.2
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3317635070",
+            "title": "Porsche Boxster 987 2.7 | 244 ch | Tiptronic S | Cabriolet | Flat 6 | Capote électrique | Jantes alliage - Visible sur Eysines",
+            "url": "https://www.leboncoin.fr/ad/voitures/3317635070",
+            "price": 28980,
+            "km": 63189,
+            "year": 2005,
+            "city": "Eysines",
+            "expected": 35700,
+            "discountPct": 19
+          },
+          {
+            "id": "3327573589",
+            "title": "Porsche Boxster 987 2.7 245 ch Gris Metero + Suivi Porsche + Boîte Manuelle",
+            "url": "https://www.leboncoin.fr/ad/voitures/3327573589",
+            "price": 28990,
+            "km": 76000,
+            "year": 2008,
+            "city": "Villenave-d'Ornon",
+            "expected": 34380,
+            "discountPct": 16
+          }
+        ],
+        "proShare": 1,
+        "rejected": 3,
+        "rejectedReasons": {
+          "mot obligatoire absent": 3
         },
         "truncated": true
       }
