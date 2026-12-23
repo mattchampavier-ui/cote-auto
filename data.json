@@ -8,16 +8,6 @@
         "date": "2026-11-23",
         "source": "chrome",
         "ok": [
-          "peugeot-208-gti-30th"
-        ],
-        "empty": [],
-        "failed": [],
-        "costUsd": 0
-      },
-      {
-        "date": "2026-11-23",
-        "source": "chrome",
-        "ok": [
           "porsche-911-997"
         ],
         "empty": [],
@@ -306,6 +296,16 @@
         "empty": [],
         "failed": [],
         "costUsd": 0
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "ok": [
+          "porsche-911-997"
+        ],
+        "empty": [],
+        "failed": [],
+        "costUsd": 0
       }
     ],
     "importedFiles": [
@@ -373,7 +373,8 @@
       "imports/2026-11-30/renault-megane-r26.json",
       "imports/2026-11-30/renault-twingo-1.json",
       "imports/2026-11-30/vw-golf-4-gti-25.json",
-      "imports/2026-12-23/peugeot-208-gti-30th.json"
+      "imports/2026-12-23/peugeot-208-gti-30th.json",
+      "imports/2026-12-23/porsche-911-997.json"
     ]
   },
   "snapshots": {
@@ -1148,6 +1149,74 @@
         "rejectedReasons": {
           "mot exclu « gt3 »": 1,
           "mot obligatoire absent": 1
+        },
+        "truncated": true
+      },
+      {
+        "date": "2026-12-23",
+        "source": "chrome",
+        "count": 17,
+        "min": 44990,
+        "p25": 52890,
+        "median": 57990,
+        "p75": 59980,
+        "max": 68990,
+        "avgKm": 100000,
+        "medianKm": 113000,
+        "refKm": 100000,
+        "refPrice": 56440,
+        "eurPer10kKm": 780,
+        "newListings": 13,
+        "sold": 0,
+        "soldMedianDays": null,
+        "activeMedianAge": 83,
+        "priceDrops": [
+          {
+            "id": "3272281258",
+            "title": "Porsche 911 CABRIOLET (997) CARRERA 4S TIPTRONIC S",
+            "url": "https://www.leboncoin.fr/ad/voitures/3272281258",
+            "from": 57890,
+            "to": 55890,
+            "totalDropPct": 3.5
+          },
+          {
+            "id": "3164278460",
+            "title": "Porsche 911 CABRIOLET (997) CARRERA TIPTRONIC S",
+            "url": "https://www.leboncoin.fr/ad/voitures/3164278460",
+            "from": 50900,
+            "to": 49900,
+            "totalDropPct": 2
+          }
+        ],
+        "bargains": [
+          {
+            "id": "3301716521",
+            "title": "PORSCHE 911 997 COUPE 3.8 355 CARRERA S / LIGNE SCART / ECHAPPEMENT SPORT / BOSE / TOIT OUVRANt",
+            "url": "https://www.leboncoin.fr/ad/voitures/3301716521",
+            "price": 44990,
+            "km": 123220,
+            "year": 2005,
+            "city": "Bernay",
+            "expected": 54630,
+            "discountPct": 18
+          },
+          {
+            "id": "3241156907",
+            "title": "Porsche 911 COUPE (997) CARRERA TIPTRONIC S",
+            "url": "https://www.leboncoin.fr/ad/voitures/3241156907",
+            "price": 45990,
+            "km": 119000,
+            "year": 2005,
+            "city": "Bazouges Cré sur Loir",
+            "expected": 54960,
+            "discountPct": 16
+          }
+        ],
+        "proShare": 1,
+        "rejected": 3,
+        "rejectedReasons": {
+          "mot obligatoire absent": 2,
+          "mot exclu « turbo »": 1
         },
         "truncated": true
       }
